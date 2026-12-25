@@ -1,0 +1,1468 @@
+total_sqft,bhk,bath,balcony,sqft_per_bhk,location,area_type,availability_status,actual_price,predicted_price,residual,abs_pct_error
+1535.0,3,3,2,511.6666666666667,Bellandur,Super built-up Area,Ready To Move,90.0,90.66,-0.66,0.74
+912.0,2,2,1,456.0,Bannerghatta Road,Built-up Area,Ready To Move,55.0,41.36,13.64,24.81
+1392.0,2,2,1,696.0,CV Raman Nagar,Super built-up Area,Under Construction,95.0,83.19,11.81,12.43
+1706.0,3,3,2,568.6666666666666,Brookefield,Super built-up Area,Ready To Move,115.0,118.9,-3.9,3.39
+1296.0,2,2,1,648.0,Murugeshpalya,Built-up Area,Ready To Move,81.0,53.57,27.43,33.87
+1335.0,2,2,0,667.5,Harlur,Super built-up Area,Ready To Move,72.76,88.29,-15.53,21.34
+5000.0,4,4,2,1250.0,9th Phase JP Nagar,Built-up Area,Ready To Move,300.0,403.84,-103.84,34.61
+1140.0,2,2,2,570.0,Kaggadasapura,Built-up Area,Ready To Move,46.0,43.65,2.35,5.11
+1190.0,2,2,2,595.0,Kogilu,Super built-up Area,Ready To Move,50.66,61.79,-11.13,21.96
+750.0,2,2,1,375.0,Kengeri,Super built-up Area,Ready To Move,40.0,29.87,10.13,25.33
+2002.0,3,3,2,667.3333333333334,Thanisandra,Super built-up Area,Ready To Move,112.0,138.62,-26.62,23.77
+1560.0,3,3,2,520.0,Other,Built-up Area,Ready To Move,85.0,118.28,-33.28,39.15
+1717.0,3,3,3,572.3333333333334,Green Glen Layout,Super built-up Area,Ready To Move,125.0,111.73,13.27,10.61
+1210.0,2,2,1,605.0,Old Madras Road,Super built-up Area,Ready To Move,74.0,54.08,19.92,26.92
+1725.0,3,2,1,575.0,Hebbal Kempapura,Built-up Area,Ready To Move,165.0,153.66,11.34,6.87
+1308.0,2,2,1,654.0,Sarjapur Road,Super built-up Area,Under Construction,75.0,81.48,-6.48,8.64
+1787.0,3,3,2,595.6666666666666,Sarjapur Road,Super built-up Area,Ready To Move,116.0,119.57,-3.57,3.07
+1400.0,2,2,1,700.0,Kothanur,Super built-up Area,Ready To Move,70.0,66.71,3.29,4.7
+1414.0,2,2,1,707.0,Hennur Road,Super built-up Area,Ready To Move,84.18,83.02,1.16,1.38
+1190.0,2,2,2,595.0,5th Phase JP Nagar,Built-up Area,Ready To Move,61.8,52.22,9.58,15.51
+1090.0,2,2,2,545.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,43.59,38.56,5.03,11.54
+1075.0,2,2,1,537.5,Chikkalasandra,Super built-up Area,Ready To Move,46.76,52.31,-5.55,11.87
+1130.0,2,2,1,565.0,Abbigere,Super built-up Area,Ready To Move,46.33,48.21,-1.88,4.06
+1185.0,2,2,1,592.5,Kaval Byrasandra,Built-up Area,Ready To Move,49.0,60.46,-11.46,23.39
+600.0,2,2,0,300.0,Margondanahalli,Plot Area,Ready To Move,35.0,27.2,7.8,22.28
+1060.0,2,2,1,530.0,Sarjapur Road,Super built-up Area,Ready To Move,55.0,61.08,-6.08,11.06
+1650.0,3,2,1,550.0,Horamavu Agara,Super built-up Area,Ready To Move,75.0,94.58,-19.58,26.1
+400.0,1,1,1,400.0,Attibele,Built-up Area,Ready To Move,12.0,1.0,11.0,91.67
+1140.0,2,2,2,570.0,Kogilu,Super built-up Area,Ready To Move,50.66,57.94,-7.28,14.37
+2273.0,3,3,2,757.6666666666666,Talaghattapura,Super built-up Area,Under Construction,145.0,157.02,-12.02,8.29
+1800.0,6,6,0,300.0,JP Nagar,Built-up Area,Ready To Move,68.0,86.82,-18.82,27.68
+905.0,1,1,1,905.0,Whitefield,Super built-up Area,Under Construction,50.0,31.55,18.45,36.91
+2790.0,4,5,3,697.5,Hebbal,Super built-up Area,Under Construction,204.0,220.49,-16.49,8.08
+1290.0,2,2,1,645.0,KR Puram,Super built-up Area,Ready To Move,49.02,55.1,-6.08,12.4
+1070.0,2,2,1,535.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,50.0,38.0,12.0,24.01
+1200.0,2,2,1,600.0,Kasavanhalli,Super built-up Area,Ready To Move,78.0,66.63,11.37,14.57
+1397.0,3,3,3,465.6666666666667,Kundalahalli,Super built-up Area,Under Construction,105.0,101.07,3.93,3.75
+1105.0,2,2,1,552.5,Doddathoguru,Super built-up Area,Ready To Move,50.0,48.83,1.17,2.34
+660.0,1,1,1,660.0,Binny Pete,Super built-up Area,Under Construction,62.0,58.97,3.03,4.89
+1125.0,2,2,1,562.5,Other,Super built-up Area,Ready To Move,75.0,88.85,-13.85,18.46
+1130.0,2,2,2,565.0,Devarachikkanahalli,Super built-up Area,Ready To Move,36.0,51.83,-15.83,43.98
+940.0,2,2,1,470.0,Kudlu Gate,Super built-up Area,Under Construction,69.57,38.77,30.8,44.27
+805.0,2,2,1,402.5,Dommasandra,Super built-up Area,Under Construction,22.14,10.65,11.49,51.91
+1047.0,2,2,1,523.5,Bellandur,Super built-up Area,Ready To Move,75.0,53.72,21.28,28.38
+1090.0,2,2,2,545.0,Varthur,Super built-up Area,Ready To Move,48.0,46.21,1.79,3.74
+1100.0,3,3,1,366.6666666666667,Other,Plot Area,Ready To Move,78.0,95.89,-17.89,22.94
+1494.0,3,2,2,498.0,Badavala Nagar,Super built-up Area,Ready To Move,94.55,88.71,5.84,6.18
+1697.0,3,3,2,565.6666666666666,Whitefield,Super built-up Area,Under Construction,94.79,109.01,-14.22,15.0
+940.0,2,2,1,470.0,Electronics City Phase 1,Super built-up Area,Ready To Move,48.0,44.13,3.87,8.07
+509.0,1,1,1,509.0,Hoskote,Super built-up Area,Under Construction,23.0,1.0,22.0,95.65
+1125.0,2,2,1,562.5,Bommasandra Industrial Area,Built-up Area,Under Construction,32.49,36.61,-4.12,12.69
+1250.0,2,2,2,625.0,Marathahalli,Built-up Area,Ready To Move,68.0,65.64,2.36,3.47
+1265.0,2,2,1,632.5,Thanisandra,Super built-up Area,Ready To Move,78.0,76.69,1.31,1.68
+2257.0,3,3,2,752.3333333333334,Ramagondanahalli,Super built-up Area,Ready To Move,155.0,152.47,2.53,1.63
+1255.0,2,2,2,627.5,Bannerghatta Road,Super built-up Area,Ready To Move,65.26,70.53,-5.27,8.07
+1601.0,3,3,3,533.6666666666666,Rayasandra,Super built-up Area,Ready To Move,70.0,76.9,-6.9,9.86
+1482.0,3,2,3,494.0,Hennur Road,Super built-up Area,Under Construction,97.0,86.24,10.76,11.1
+1397.0,3,3,2,465.6666666666667,Kundalahalli,Super built-up Area,Ready To Move,110.0,100.73,9.27,8.43
+1614.0,3,3,2,538.0,Yelahanka,Super built-up Area,Ready To Move,95.0,94.84,0.16,0.17
+1386.0,4,3,2,346.5,Other,Plot Area,Ready To Move,93.0,109.27,-16.27,17.49
+2503.0,4,4,0,625.75,7th Phase JP Nagar,Super built-up Area,Under Construction,188.0,193.09,-5.09,2.71
+1315.0,2,2,3,657.5,Yelahanka,Built-up Area,Ready To Move,75.0,65.75,9.25,12.33
+1575.0,3,3,3,525.0,Electronic City,Super built-up Area,Ready To Move,101.0,92.88,8.12,8.04
+1153.0,2,2,2,576.5,Budigere,Super built-up Area,Ready To Move,57.0,56.91,0.09,0.15
+1200.0,2,2,0,600.0,Laggere,Plot Area,Ready To Move,75.0,96.41,-21.41,28.55
+1640.0,3,3,2,546.6666666666666,Rajaji Nagar,Super built-up Area,Ready To Move,220.0,268.72,-48.72,22.14
+1301.0,2,2,1,650.5,HRBR Layout,Super built-up Area,Under Construction,120.0,88.17,31.83,26.52
+1250.0,3,3,2,416.6666666666667,Hoskote,Super built-up Area,Ready To Move,50.0,47.43,2.57,5.15
+1413.0,3,2,2,471.0,Other,Super built-up Area,Ready To Move,75.0,107.79,-32.79,43.73
+1801.0,3,3,2,600.3333333333334,Hegde Nagar,Super built-up Area,Ready To Move,115.0,120.29,-5.29,4.6
+2444.0,4,4,2,611.0,Whitefield,Built-up Area,Ready To Move,145.0,167.22,-22.22,15.32
+1200.0,3,3,1,400.0,Sarjapur Road,Plot Area,Under Construction,95.0,83.38,11.62,12.23
+1397.0,3,3,3,465.6666666666667,Kundalahalli,Super built-up Area,Ready To Move,105.0,99.76,5.24,4.99
+1185.0,2,2,2,592.5,HSR Layout,Super built-up Area,Ready To Move,60.0,54.6,5.4,9.0
+375.0,1,1,0,375.0,Other,Built-up Area,Ready To Move,26.0,33.1,-7.1,27.32
+1575.0,3,3,2,525.0,Talaghattapura,Super built-up Area,Ready To Move,80.0,93.28,-13.28,16.6
+992.0,2,2,2,496.0,Kammasandra,Super built-up Area,Under Construction,25.79,38.82,-13.03,50.53
+1390.0,3,2,2,463.3333333333333,Kathriguppe,Super built-up Area,Ready To Move,76.45,82.56,-6.11,7.99
+1085.0,2,2,1,542.5,Thubarahalli,Super built-up Area,Ready To Move,70.0,55.89,14.11,20.16
+1113.12,2,2,2,556.56,Electronics City Phase 1,Super built-up Area,Ready To Move,55.0,56.47,-1.47,2.68
+1184.0,2,2,1,592.0,LB Shastri Nagar,Built-up Area,Ready To Move,69.0,58.6,10.4,15.07
+1830.0,3,2,3,610.0,Hennur,Super built-up Area,Ready To Move,113.0,102.48,10.52,9.31
+1089.0,2,2,1,544.5,Uttarahalli,Super built-up Area,Ready To Move,43.55,42.63,0.92,2.1
+3000.0,3,3,2,1000.0,Other,Super built-up Area,Ready To Move,400.0,250.81,149.19,37.3
+882.0,2,2,1,441.0,Uttarahalli,Built-up Area,Ready To Move,30.0,22.95,7.05,23.49
+1170.0,2,2,2,585.0,Ramamurthy Nagar,Super built-up Area,Under Construction,44.0,53.4,-9.4,21.37
+945.0,2,2,1,472.5,Bisuvanahalli,Super built-up Area,Ready To Move,33.0,42.27,-9.27,28.1
+1444.0,3,2,1,481.3333333333333,Haralur Road,Super built-up Area,Ready To Move,80.0,72.0,8.0,9.99
+1195.0,2,2,1,597.5,Lakshminarayana Pura,Built-up Area,Ready To Move,75.0,75.76,-0.76,1.02
+1260.0,2,2,2,630.0,Uttarahalli,Super built-up Area,Ready To Move,55.0,54.82,0.18,0.33
+1080.0,2,2,2,540.0,8th Phase JP Nagar,Super built-up Area,Under Construction,38.0,41.31,-3.31,8.72
+1053.0,2,2,1,526.5,Neeladri Nagar,Super built-up Area,Ready To Move,45.0,43.25,1.75,3.9
+1031.0,2,2,1,515.5,Electronic City Phase II,Super built-up Area,Ready To Move,56.35,33.47,22.88,40.6
+1410.0,3,2,2,470.0,Akshaya Nagar,Super built-up Area,Ready To Move,75.0,69.05,5.95,7.94
+2700.0,4,4,2,675.0,Kothanur,Plot Area,Ready To Move,175.0,192.77,-17.77,10.16
+1174.0,2,2,1,587.0,Harlur,Super built-up Area,Ready To Move,74.0,74.92,-0.92,1.25
+3033.0,4,4,1,758.25,Hosakerehalli,Super built-up Area,Ready To Move,326.0,282.31,43.69,13.4
+1183.0,2,2,1,591.5,Kudlu Gate,Super built-up Area,Under Construction,79.54,57.47,22.07,27.75
+900.0,2,2,2,450.0,Uttarahalli,Super built-up Area,Ready To Move,35.0,27.12,7.88,22.53
+1680.0,3,3,3,560.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,125.0,118.42,6.58,5.26
+1500.0,4,3,2,375.0,2nd Stage Nagarbhavi,Plot Area,Ready To Move,230.0,237.02,-7.02,3.05
+1000.0,2,2,1,500.0,Yelahanka New Town,Built-up Area,Ready To Move,44.0,50.06,-6.06,13.78
+2585.5,4,4,0,646.375,Sarjapur,Built-up Area,Under Construction,139.5,163.07,-23.57,16.9
+654.0,1,1,1,654.0,Yelahanka,Super built-up Area,Ready To Move,38.0,14.89,23.11,60.82
+1200.0,2,2,1,600.0,Marathahalli,Super built-up Area,Ready To Move,53.0,66.52,-13.52,25.51
+1092.0,2,2,2,546.0,Haralur Road,Super built-up Area,Ready To Move,44.0,45.8,-1.8,4.08
+1843.0,3,3,2,614.3333333333334,Kanakpura Road,Super built-up Area,Ready To Move,96.2,117.76,-21.56,22.41
+1280.0,3,2,2,426.6666666666667,Uttarahalli,Super built-up Area,Under Construction,60.0,53.77,6.23,10.39
+1500.0,3,2,1,500.0,Electronic City,Built-up Area,Ready To Move,100.0,83.29,16.71,16.71
+1476.0,3,3,0,492.0,Kasavanhalli,Super built-up Area,Ready To Move,89.0,88.48,0.52,0.59
+710.0,2,2,0,355.0,Anjanapura,Super built-up Area,Ready To Move,25.0,12.13,12.87,51.49
+950.0,2,2,1,475.0,Munnekollal,Super built-up Area,Under Construction,46.5,43.04,3.46,7.43
+1623.0,3,3,3,541.0,Other,Super built-up Area,Ready To Move,155.0,126.69,28.31,18.27
+1080.0,3,2,1,360.0,Bisuvanahalli,Built-up Area,Ready To Move,45.0,42.51,2.49,5.52
+1470.0,3,2,3,490.0,Jalahalli,Super built-up Area,Ready To Move,102.0,97.38,4.62,4.53
+1255.0,2,2,1,627.5,Hennur,Super built-up Area,Ready To Move,58.0,57.22,0.78,1.35
+1409.0,2,2,2,704.5,Ambedkar Nagar,Super built-up Area,Ready To Move,95.0,79.53,15.47,16.29
+1600.0,4,4,0,400.0,Attibele,Built-up Area,Ready To Move,52.8,80.18,-27.38,51.86
+920.0,2,2,2,460.0,Sarjapur,Super built-up Area,Ready To Move,33.0,24.57,8.43,25.54
+1090.0,2,2,2,545.0,Kasavanhalli,Super built-up Area,Ready To Move,59.8,57.19,2.61,4.36
+850.0,2,2,1,425.0,Dommasandra,Super built-up Area,Under Construction,25.4,14.11,11.29,44.44
+2990.0,4,4,2,747.5,Other,Built-up Area,Ready To Move,324.0,246.04,77.96,24.06
+2400.0,5,3,2,480.0,Banashankari Stage II,Plot Area,Ready To Move,510.0,243.81,266.19,52.19
+1000.0,2,2,2,500.0,Kereguddadahalli,Super built-up Area,Ready To Move,30.0,38.8,-8.8,29.33
+650.0,1,1,1,650.0,Yelahanka New Town,Built-up Area,Ready To Move,17.0,17.58,-0.58,3.42
+1100.0,3,2,2,366.6666666666667,Sahakara Nagar,Super built-up Area,Ready To Move,75.0,59.43,15.57,20.77
+1351.0,2,2,1,675.5,Ambalipura,Super built-up Area,Ready To Move,77.0,84.34,-7.34,9.53
+1130.0,2,2,2,565.0,Other,Built-up Area,Ready To Move,68.0,84.51,-16.51,24.27
+1600.0,3,2,1,533.3333333333334,Murugeshpalya,Super built-up Area,Ready To Move,65.0,80.81,-15.81,24.32
+628.0,1,1,1,628.0,Yelahanka,Super built-up Area,Ready To Move,24.0,13.86,10.14,42.25
+1515.0,3,2,2,505.0,6th Phase JP Nagar,Super built-up Area,Ready To Move,135.0,99.18,35.82,26.54
+3100.0,4,5,1,775.0,Other,Super built-up Area,Ready To Move,385.0,262.37,122.63,31.85
+950.0,2,2,2,475.0,Sarjapur,Super built-up Area,Ready To Move,32.5,26.88,5.62,17.29
+1095.0,2,2,2,547.5,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,38.33,38.94,-0.61,1.6
+1200.0,2,2,2,600.0,Sarjapur Road,Super built-up Area,Ready To Move,75.0,70.88,4.12,5.49
+1965.0,3,4,2,655.0,Thanisandra,Super built-up Area,Ready To Move,125.0,136.4,-11.4,9.12
+1101.0,2,2,2,550.5,Kasturi Nagar,Super built-up Area,Ready To Move,65.0,62.88,2.12,3.27
+1067.0,2,2,1,533.5,Chikkabanavar,Super built-up Area,Ready To Move,38.0,50.56,-12.56,33.06
+1343.0,2,2,2,671.5,EPIP Zone,Super built-up Area,Ready To Move,86.0,83.35,2.65,3.09
+1092.0,3,3,1,364.0,Other,Plot Area,Ready To Move,95.0,95.18,-0.18,0.19
+1740.0,3,3,2,580.0,Yelahanka New Town,Plot Area,Ready To Move,150.0,126.74,23.26,15.5
+1602.0,3,2,1,534.0,Other,Super built-up Area,Under Construction,165.0,126.98,38.02,23.04
+1006.0,2,2,2,503.0,Pai Layout,Super built-up Area,Ready To Move,35.0,34.55,0.45,1.28
+780.0,1,1,1,780.0,Domlur,Super built-up Area,Ready To Move,70.0,47.93,22.07,31.52
+1143.0,2,2,1,571.5,Kudlu,Super built-up Area,Ready To Move,55.0,55.56,-0.56,1.03
+2500.0,5,7,0,500.0,Kodichikkanahalli,Built-up Area,Ready To Move,125.0,154.34,-29.34,23.47
+1200.0,2,2,1,600.0,Hulimavu,Super built-up Area,Ready To Move,50.0,70.17,-20.17,40.34
+1950.0,5,6,3,390.0,Brookefield,Plot Area,Ready To Move,175.0,136.75,38.25,21.86
+900.0,2,2,0,450.0,Margondanahalli,Plot Area,Ready To Move,49.0,50.29,-1.29,2.63
+1950.0,3,3,3,650.0,Domlur,Super built-up Area,Ready To Move,165.0,151.99,13.01,7.89
+680.0,2,3,2,340.0,Other,Plot Area,Under Construction,60.0,70.06,-10.06,16.76
+921.0,2,2,2,460.5,Bellandur,Super built-up Area,Ready To Move,40.0,43.05,-3.05,7.62
+1360.0,3,2,1,453.3333333333333,Electronic City,Super built-up Area,Ready To Move,64.99,74.52,-9.53,14.66
+1360.0,3,2,2,453.3333333333333,Other,Super built-up Area,Ready To Move,73.0,103.05,-30.05,41.17
+1200.0,2,2,2,600.0,Thubarahalli,Super built-up Area,Ready To Move,78.0,63.77,14.23,18.25
+777.4,2,2,0,388.7,Kengeri Satellite Town,Super built-up Area,Ready To Move,25.0,29.94,-4.94,19.77
+1435.0,3,2,2,478.3333333333333,Bellandur,Super built-up Area,Ready To Move,115.0,80.63,34.37,29.88
+1194.0,2,2,2,597.0,Haralur Road,Super built-up Area,Ready To Move,47.0,53.65,-6.65,14.14
+1141.0,2,2,1,570.5,Babusapalaya,Super built-up Area,Ready To Move,46.0,45.11,0.89,1.93
+1243.0,2,2,1,621.5,Haralur Road,Super built-up Area,Ready To Move,46.0,58.39,-12.39,26.94
+1850.0,3,3,2,616.6666666666666,BTM 2nd Stage,Built-up Area,Ready To Move,170.0,168.54,1.46,0.86
+1425.0,3,2,1,475.0,Kalena Agrahara,Super built-up Area,Ready To Move,70.0,76.55,-6.55,9.35
+2569.0,4,4,1,642.25,Harlur,Built-up Area,Ready To Move,175.0,189.04,-14.04,8.02
+1025.0,2,2,1,512.5,Uttarahalli,Super built-up Area,Ready To Move,35.88,37.71,-1.83,5.1
+790.5,1,1,0,790.5,Balagere,Super built-up Area,Under Construction,42.295,41.13,1.17,2.76
+1200.0,3,3,1,400.0,Other,Built-up Area,Ready To Move,68.0,87.05,-19.05,28.02
+1035.0,2,2,1,517.5,Varthur,Super built-up Area,Ready To Move,60.0,42.95,17.05,28.42
+1533.0,3,3,2,511.0,Other,Built-up Area,Ready To Move,115.0,115.86,-0.86,0.75
+600.0,1,1,1,600.0,Arekere,Built-up Area,Ready To Move,28.0,4.63,23.37,83.47
+1320.0,3,2,1,440.0,Other,Plot Area,Ready To Move,95.0,114.48,-19.48,20.51
+1299.0,2,2,3,649.5,Kodichikkanahalli,Super built-up Area,Ready To Move,58.0,60.78,-2.78,4.79
+1705.0,3,3,1,568.3333333333334,Lingadheeranahalli,Super built-up Area,Ready To Move,110.0,112.23,-2.23,2.03
+1200.0,2,2,2,600.0,Kasavanhalli,Super built-up Area,Ready To Move,60.0,65.66,-5.66,9.43
+2265.0,3,3,2,755.0,Kanakpura Road,Super built-up Area,Under Construction,136.0,156.81,-20.81,15.3
+1580.0,3,3,1,526.6666666666666,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,83.74,78.17,5.57,6.65
+1545.0,3,2,2,515.0,Kadubeesanahalli,Super built-up Area,Ready To Move,66.0,97.2,-31.2,47.28
+960.0,2,2,1,480.0,Hennur,Super built-up Area,Ready To Move,48.0,34.52,13.48,28.09
+1050.0,2,2,2,525.0,Rachenahalli,Super built-up Area,Ready To Move,52.08,49.45,2.63,5.06
+1255.0,2,2,2,627.5,Varthur Road,Super built-up Area,Under Construction,52.76,63.3,-10.54,19.98
+1916.0,3,2,1,638.6666666666666,Hulimavu,Super built-up Area,Under Construction,150.0,130.61,19.39,12.92
+1750.0,3,3,2,583.3333333333334,HSR Layout,Super built-up Area,Ready To Move,95.0,101.13,-6.13,6.45
+1025.0,3,2,1,341.6666666666667,Electronic City,Super built-up Area,Ready To Move,47.0,44.56,2.44,5.2
+1325.0,3,2,2,441.6666666666667,Garudachar Palya,Super built-up Area,Ready To Move,60.8,64.58,-3.78,6.22
+1418.0,2,2,2,709.0,Thigalarapalya,Super built-up Area,Ready To Move,105.0,95.28,9.72,9.25
+1740.0,3,2,1,580.0,Hebbal,Super built-up Area,Ready To Move,137.0,126.42,10.58,7.72
+1128.0,2,2,1,564.0,Electronic City,Super built-up Area,Under Construction,65.58,60.88,4.7,7.17
+2100.0,4,6,1,525.0,Vijayanagar,Plot Area,Ready To Move,252.0,162.62,89.38,35.47
+1540.0,3,3,3,513.3333333333334,Banashankari,Built-up Area,Ready To Move,80.0,86.41,-6.41,8.02
+1600.0,3,2,2,533.3333333333334,Basavangudi,Super built-up Area,Ready To Move,160.0,148.79,11.21,7.01
+845.0,2,2,1,422.5,Bisuvanahalli,Super built-up Area,Ready To Move,37.0,34.58,2.42,6.54
+904.0,2,2,1,452.0,Kereguddadahalli,Built-up Area,Ready To Move,30.0,28.63,1.37,4.55
+4144.0,5,5,1,828.8,Whitefield,Built-up Area,Ready To Move,331.0,327.56,3.44,1.04
+1583.0,3,3,3,527.6666666666666,Marathahalli,Super built-up Area,Ready To Move,109.0,95.01,13.99,12.83
+5400.0,4,5,3,1350.0,Whitefield,Plot Area,Ready To Move,475.0,467.93,7.07,1.49
+4800.0,4,3,3,1200.0,TC Palaya,Plot Area,Ready To Move,302.0,403.99,-101.99,33.77
+2100.0,3,4,2,700.0,Other,Super built-up Area,Ready To Move,255.0,171.41,83.59,32.78
+1200.0,2,2,1,600.0,Margondanahalli,Plot Area,Ready To Move,58.5,72.4,-13.9,23.76
+1450.0,3,2,3,483.3333333333333,Kalena Agrahara,Super built-up Area,Ready To Move,85.0,76.83,8.17,9.61
+1157.0,2,2,1,578.5,Sarjapur,Super built-up Area,Under Construction,40.0,45.09,-5.09,12.73
+1127.0,2,2,1,563.5,HSR Layout,Super built-up Area,Ready To Move,68.0,51.11,16.89,24.84
+700.0,1,1,1,700.0,Kogilu,Super built-up Area,Ready To Move,30.84,17.63,13.21,42.83
+1188.0,2,2,3,594.0,Hulimavu,Built-up Area,Ready To Move,46.0,63.54,-17.54,38.14
+909.0,2,2,1,454.5,8th Phase JP Nagar,Super built-up Area,Ready To Move,40.9,27.82,13.08,31.98
+2250.0,3,3,2,750.0,Other,Built-up Area,Ready To Move,199.0,179.99,19.01,9.55
+1560.0,3,2,3,520.0,Kaggadasapura,Super built-up Area,Ready To Move,72.0,78.34,-6.34,8.81
+740.0,2,1,1,370.0,Chandapura,Built-up Area,Ready To Move,22.0,10.83,11.17,50.79
+488.0,1,1,1,488.0,Yelahanka New Town,Built-up Area,Ready To Move,20.0,11.18,8.82,44.09
+2475.0,3,4,3,825.0,Malleshwaram,Super built-up Area,Ready To Move,326.0,307.0,19.0,5.83
+1200.0,1,1,1,1200.0,Other,Plot Area,Ready To Move,28.0,82.5,-54.5,194.65
+1229.0,2,2,2,614.5,Sarjapur Road,Super built-up Area,Ready To Move,70.0,73.11,-3.11,4.45
+1015.0,2,2,2,507.5,Chandapura,Super built-up Area,Under Construction,25.88,37.16,-11.28,43.59
+1020.0,2,2,2,510.0,Uttarahalli,Built-up Area,Ready To Move,45.0,32.6,12.4,27.56
+1133.0,2,2,2,566.5,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,40.0,41.87,-1.87,4.67
+1595.0,3,3,3,531.6666666666666,Doddathoguru,Super built-up Area,Ready To Move,62.0,85.71,-23.71,38.23
+1175.0,2,2,1,587.5,7th Phase JP Nagar,Super built-up Area,Ready To Move,82.0,79.33,2.67,3.26
+2505.0,3,3,2,835.0,Other,Super built-up Area,Ready To Move,165.0,206.54,-41.54,25.18
+1145.0,2,2,2,572.5,Nagarbhavi,Super built-up Area,Ready To Move,40.0,85.16,-45.16,112.91
+1785.0,3,3,2,595.0,Jakkur,Built-up Area,Ready To Move,130.0,113.44,16.56,12.74
+866.0,2,2,2,433.0,Kodigehaali,Built-up Area,Ready To Move,32.0,36.01,-4.01,12.52
+1243.0,2,2,2,621.5,Haralur Road,Super built-up Area,Ready To Move,46.0,57.42,-11.42,24.82
+1128.0,2,2,1,564.0,Electronic City,Super built-up Area,Under Construction,67.0,60.88,6.12,9.14
+1145.0,2,2,1,572.5,Other,Super built-up Area,Ready To Move,63.0,90.39,-27.39,43.47
+1855.0,3,3,3,618.3333333333334,Yeshwanthpur,Super built-up Area,Ready To Move,140.0,139.3,0.7,0.5
+1050.0,2,2,2,525.0,Bommanahalli,Super built-up Area,Ready To Move,46.0,46.47,-0.47,1.01
+1194.0,2,2,1,597.0,Hosur Road,Super built-up Area,Under Construction,71.64,63.64,8.0,11.17
+1246.0,2,2,1,623.0,Vittasandra,Super built-up Area,Ready To Move,67.0,65.22,1.78,2.66
+1125.0,2,2,1,562.5,Electronic City Phase II,Built-up Area,Under Construction,32.63,38.27,-5.64,17.27
+1786.0,3,2,2,595.3333333333334,Kothanur,Super built-up Area,Ready To Move,106.0,97.85,8.15,7.68
+1050.0,2,2,2,525.0,Varthur Road,Super built-up Area,Ready To Move,42.7,46.22,-3.52,8.24
+1612.0,3,3,1,537.3333333333334,Sarjapur Road,Super built-up Area,Ready To Move,98.38,104.89,-6.51,6.62
+2842.0,3,3,2,947.3333333333334,Whitefield,Built-up Area,Under Construction,162.0,207.66,-45.66,28.18
+1839.0,3,3,3,613.0,Other,Super built-up Area,Ready To Move,160.0,146.01,13.99,8.75
+1920.0,3,3,2,640.0,Hebbal,Super built-up Area,Under Construction,134.0,143.95,-9.95,7.42
+3251.97,4,4,2,812.9925,Whitefield,Super built-up Area,Ready To Move,270.0,248.27,21.73,8.05
+1680.0,3,3,1,560.0,Hosa Road,Super built-up Area,Under Construction,101.0,107.6,-6.6,6.53
+1200.0,2,2,2,600.0,Cox Town,Super built-up Area,Ready To Move,140.0,88.72,51.28,36.63
+1830.0,3,3,1,610.0,Sarjapur Road,Built-up Area,Under Construction,119.0,121.95,-2.95,2.48
+1200.0,2,2,1,600.0,Ananth Nagar,Super built-up Area,Under Construction,36.0,54.72,-18.72,52.0
+950.0,2,2,0,475.0,Other,Built-up Area,Ready To Move,65.0,72.6,-7.6,11.7
+660.0,1,1,0,660.0,Rajaji Nagar,Built-up Area,Ready To Move,75.0,183.89,-108.89,145.19
+1060.0,2,2,2,530.0,Kaggadasapura,Super built-up Area,Ready To Move,48.0,41.24,6.76,14.07
+1420.0,2,2,1,710.0,Hebbal,Super built-up Area,Under Construction,99.39,101.27,-1.88,1.89
+1004.0,2,2,1,502.0,HBR Layout,Super built-up Area,Ready To Move,49.0,66.34,-17.34,35.39
+1073.5,2,2,0,536.75,8th Phase JP Nagar,Super built-up Area,Under Construction,54.005,42.76,11.24,20.82
+2400.0,5,4,0,480.0,Chikkabanavar,Built-up Area,Ready To Move,97.0,146.83,-49.83,51.37
+1500.0,3,3,3,500.0,Tumkur Road,Super built-up Area,Ready To Move,100.0,97.21,2.79,2.79
+1208.0,2,2,2,604.0,Marathahalli,Super built-up Area,Ready To Move,70.0,66.16,3.84,5.49
+2070.0,3,3,3,690.0,Other,Super built-up Area,Ready To Move,135.0,166.67,-31.67,23.46
+1476.0,3,3,1,492.0,Bannerghatta Road,Super built-up Area,Under Construction,125.0,89.45,35.55,28.44
+1891.0,3,3,1,630.3333333333334,Hennur Road,Super built-up Area,Ready To Move,139.0,124.54,14.46,10.4
+1020.0,2,2,0,510.0,Hennur Road,Built-up Area,Ready To Move,45.0,49.93,-4.93,10.95
+1420.0,3,2,2,473.3333333333333,7th Phase JP Nagar,Super built-up Area,Ready To Move,96.0,95.05,0.95,0.99
+2100.0,3,3,3,700.0,Other,Super built-up Area,Ready To Move,170.0,169.35,0.65,0.38
+1140.0,2,2,1,570.0,Kogilu,Super built-up Area,Ready To Move,50.66,58.91,-8.25,16.29
+1500.0,3,3,1,500.0,Uttarahalli,Super built-up Area,Ready To Move,68.0,74.19,-6.19,9.11
+1801.0,3,3,2,600.3333333333334,Thanisandra,Super built-up Area,Ready To Move,115.0,120.65,-5.65,4.91
+2429.0,4,3,1,607.25,Choodasandra,Built-up Area,Under Construction,210.0,161.47,48.53,23.11
+1200.0,2,2,2,600.0,Sahakara Nagar,Built-up Area,Ready To Move,60.0,69.52,-9.52,15.86
+2100.0,4,3,1,525.0,Kudlu,Super built-up Area,Ready To Move,114.0,129.86,-15.86,13.91
+1180.0,2,2,3,590.0,6th Phase JP Nagar,Super built-up Area,Ready To Move,80.0,73.39,6.61,8.26
+1255.0,2,2,1,627.5,Hennur,Super built-up Area,Ready To Move,55.5,57.22,-1.72,3.1
+1000.0,2,2,1,500.0,Other,Super built-up Area,Ready To Move,60.0,79.23,-19.23,32.05
+640.0,1,1,0,640.0,Domlur,Built-up Area,Ready To Move,55.0,39.63,15.37,27.95
+1949.0,3,3,1,649.6666666666666,Hennur Road,Super built-up Area,Ready To Move,133.0,129.73,3.27,2.46
+1280.0,2,2,0,640.0,Whitefield,Built-up Area,Ready To Move,85.0,71.41,13.59,15.98
+400.0,1,2,1,400.0,Other,Plot Area,Ready To Move,50.0,51.99,-1.99,3.97
+1100.0,2,2,0,550.0,Other,Built-up Area,Ready To Move,106.0,84.15,21.85,20.62
+1075.0,3,2,1,358.3333333333333,Bisuvanahalli,Super built-up Area,Ready To Move,52.0,45.82,6.18,11.89
+711.0,1,1,1,711.0,Kanakapura,Super built-up Area,Under Construction,38.0,17.94,20.06,52.79
+1261.0,3,2,1,420.3333333333333,Thanisandra,Super built-up Area,Ready To Move,80.0,72.24,7.76,9.7
+1521.0,3,3,1,507.0,Lingadheeranahalli,Super built-up Area,Ready To Move,95.0,95.78,-0.78,0.82
+1018.0,2,2,1,509.0,Hormavu,Super built-up Area,Ready To Move,50.8,43.37,7.43,14.62
+1135.0,2,2,2,567.5,Other,Super built-up Area,Ready To Move,68.0,88.64,-20.64,30.36
+1115.0,2,2,2,557.5,Choodasandra,Super built-up Area,Ready To Move,50.0,55.01,-5.01,10.03
+1654.0,3,3,2,551.3333333333334,Hennur Road,Super built-up Area,Ready To Move,97.8,102.37,-4.57,4.67
+1200.0,2,2,1,600.0,1st Phase JP Nagar,Super built-up Area,Ready To Move,86.0,99.89,-13.89,16.16
+470.0,1,1,1,470.0,Rayasandra,Built-up Area,Ready To Move,21.0,1.0,20.0,95.24
+905.0,2,2,1,452.5,Bannerghatta Road,Super built-up Area,Ready To Move,65.0,44.57,20.43,31.43
+2500.0,4,5,2,625.0,Marathahalli,Super built-up Area,Ready To Move,175.0,175.9,-0.9,0.51
+1069.0,3,2,2,356.3333333333333,Hoskote,Super built-up Area,Ready To Move,38.0,30.15,7.85,20.65
+1005.0,2,2,1,502.5,AECS Layout,Super built-up Area,Ready To Move,55.0,49.66,5.34,9.71
+1735.0,3,3,2,578.3333333333334,GM Palaya,Built-up Area,Ready To Move,70.0,98.84,-28.84,41.2
+1639.5,3,3,0,546.5,Whitefield,Super built-up Area,Under Construction,92.63,105.81,-13.18,14.23
+2996.0,4,4,3,749.0,Other,Super built-up Area,Ready To Move,200.0,249.39,-49.39,24.69
+1360.0,3,2,3,453.3333333333333,Sompura,Super built-up Area,Ready To Move,45.0,60.86,-15.86,35.25
+351.0,1,1,1,351.0,Anekal,Built-up Area,Ready To Move,16.0,1.0,15.0,93.75
+735.0,1,1,1,735.0,Other,Super built-up Area,Ready To Move,75.0,50.1,24.9,33.2
+650.0,1,1,1,650.0,Other,Super built-up Area,Under Construction,50.0,48.06,1.94,3.89
+1046.0,2,2,0,523.0,Vijayanagar,Super built-up Area,Under Construction,49.06,65.85,-16.79,34.22
+1683.0,3,3,1,561.0,Lingadheeranahalli,Super built-up Area,Ready To Move,109.0,110.27,-1.27,1.16
+995.0,2,2,1,497.5,Vasanthapura,Super built-up Area,Ready To Move,34.82,41.07,-6.25,17.94
+1250.0,2,2,1,625.0,Electronic City,Built-up Area,Ready To Move,62.0,65.2,-3.2,5.16
+1175.0,2,2,2,587.5,Talaghattapura,Super built-up Area,Ready To Move,62.0,61.63,0.37,0.59
+2225.0,3,4,2,741.6666666666666,Ambedkar Nagar,Super built-up Area,Ready To Move,169.0,152.39,16.61,9.83
+1203.0,2,2,2,601.5,HSR Layout,Super built-up Area,Ready To Move,60.0,55.99,4.01,6.69
+535.0,1,1,1,535.0,Other,Super built-up Area,Ready To Move,35.0,42.2,-7.2,20.58
+1243.0,2,2,1,621.5,Haralur Road,Super built-up Area,Ready To Move,46.0,58.39,-12.39,26.94
+3181.0,4,4,0,795.25,Jakkur,Super built-up Area,Under Construction,260.5,246.36,14.14,5.43
+1116.0,2,2,1,558.0,Magadi Road,Super built-up Area,Under Construction,50.0,45.0,5.0,10.01
+1030.0,2,2,1,515.0,Hormavu,Super built-up Area,Ready To Move,49.35,44.3,5.05,10.24
+1512.0,3,3,2,504.0,Sector 2 HSR Layout,Super built-up Area,Ready To Move,80.0,101.75,-21.75,27.19
+1700.0,3,3,2,566.6666666666666,Bhoganhalli,Built-up Area,Ready To Move,126.0,102.9,23.1,18.33
+1370.0,2,2,2,685.0,Other,Built-up Area,Ready To Move,75.0,102.97,-27.97,37.3
+540.0,1,1,1,540.0,Other,Built-up Area,Ready To Move,36.0,38.65,-2.65,7.35
+970.0,2,2,0,485.0,Doddathoguru,Super built-up Area,Ready To Move,33.0,39.41,-6.41,19.44
+435.0,1,1,1,435.0,Electronic City,Built-up Area,Ready To Move,19.5,4.99,14.51,74.43
+1232.0,2,2,1,616.0,Hennur Road,Super built-up Area,Under Construction,69.61,70.33,-0.72,1.03
+1305.0,3,3,2,435.0,Frazer Town,Built-up Area,Ready To Move,95.45,123.07,-27.62,28.94
+1253.0,2,2,1,626.5,Ramagondanahalli,Super built-up Area,Under Construction,52.66,68.12,-15.46,29.35
+1225.0,2,2,1,612.5,Haralur Road,Super built-up Area,Under Construction,77.0,58.32,18.68,24.26
+1221.0,2,2,2,610.5,Electronic City,Super built-up Area,Ready To Move,68.0,65.75,2.25,3.31
+1050.0,2,2,2,525.0,Rachenahalli,Super built-up Area,Ready To Move,52.07,49.45,2.62,5.04
+1800.0,3,2,2,600.0,Rajaji Nagar,Super built-up Area,Ready To Move,250.0,281.94,-31.94,12.77
+2409.0,3,3,2,803.0,Rajaji Nagar,Super built-up Area,Ready To Move,360.0,337.49,22.51,6.25
+1400.0,3,3,2,466.6666666666667,Other,Super built-up Area,Ready To Move,90.0,107.72,-17.72,19.69
+1355.0,2,2,1,677.5,Electronic City,Super built-up Area,Under Construction,72.9,78.34,-5.44,7.47
+1843.0,3,3,2,614.3333333333334,Kanakpura Road,Super built-up Area,Ready To Move,95.0,117.76,-22.76,23.96
+1278.0,2,2,2,639.0,Sarjapur Road,Super built-up Area,Ready To Move,95.0,76.88,18.12,19.07
+3000.0,8,8,0,375.0,Bommanahalli,Built-up Area,Ready To Move,140.0,166.23,-26.23,18.74
+1751.0,3,2,1,583.6666666666666,Green Glen Layout,Super built-up Area,Ready To Move,115.0,115.63,-0.63,0.55
+1546.0,3,3,2,515.3333333333334,Panathur,Super built-up Area,Ready To Move,99.0,101.77,-2.77,2.8
+2400.0,4,3,3,600.0,Brookefield,Super built-up Area,Ready To Move,140.0,175.09,-35.09,25.06
+645.0,1,1,1,645.0,Chandapura,Super built-up Area,Under Construction,16.45,4.3,12.15,73.85
+950.0,2,2,1,475.0,Kereguddadahalli,Built-up Area,Ready To Move,32.0,32.17,-0.17,0.54
+900.0,2,2,0,450.0,Margondanahalli,Plot Area,Ready To Move,55.0,50.29,4.71,8.57
+615.0,1,1,1,615.0,Jalahalli,Super built-up Area,Ready To Move,46.0,30.83,15.17,32.99
+1305.0,2,2,2,652.5,Thanisandra,Super built-up Area,Ready To Move,90.0,78.79,11.21,12.46
+1175.0,2,2,1,587.5,Electronics City Phase 1,Super built-up Area,Under Construction,57.0,63.52,-6.52,11.44
+600.0,1,1,0,600.0,Jalahalli,Plot Area,Ready To Move,37.0,45.24,-8.24,22.26
+1265.0,2,2,1,632.5,Thanisandra,Super built-up Area,Under Construction,72.0,78.0,-6.0,8.33
+2400.0,5,4,1,480.0,BEML Layout,Plot Area,Ready To Move,225.0,179.48,45.52,20.23
+1220.0,2,2,2,610.0,Dasarahalli,Super built-up Area,Ready To Move,52.0,61.12,-9.12,17.54
+1090.0,2,2,3,545.0,Billekahalli,Super built-up Area,Ready To Move,52.0,60.83,-8.83,16.99
+1650.0,3,3,2,550.0,Other,Built-up Area,Ready To Move,140.0,126.33,13.67,9.77
+1050.0,2,2,2,525.0,Rachenahalli,Super built-up Area,Ready To Move,52.71,49.45,3.26,6.19
+1025.0,2,2,1,512.5,Electronic City,Super built-up Area,Ready To Move,54.0,51.64,2.36,4.37
+750.0,1,1,0,750.0,Other,Plot Area,Ready To Move,56.25,65.7,-9.45,16.8
+892.0,2,2,1,446.0,Bannerghatta Road,Super built-up Area,Ready To Move,39.0,43.57,-4.57,11.72
+1200.0,2,1,0,600.0,Other,Plot Area,Ready To Move,70.0,108.53,-38.53,55.05
+1313.0,2,2,2,656.5,Jalahalli,Super built-up Area,Under Construction,68.0,89.11,-21.11,31.05
+1465.0,3,2,2,488.3333333333333,Other,Super built-up Area,Ready To Move,88.0,112.44,-24.44,27.78
+1050.0,2,2,2,525.0,KR Puram,Built-up Area,Ready To Move,55.0,31.9,23.1,41.99
+1194.0,2,2,2,597.0,Parappana Agrahara,Super built-up Area,Ready To Move,46.0,50.14,-4.14,9.0
+1620.0,3,3,2,540.0,Yelahanka,Built-up Area,Ready To Move,90.0,91.63,-1.63,1.81
+1749.0,3,3,2,583.0,Harlur,Super built-up Area,Ready To Move,120.0,121.24,-1.24,1.03
+1700.0,3,3,2,566.6666666666666,Other,Super built-up Area,Under Construction,111.0,135.86,-24.86,22.4
+1344.0,2,2,1,672.0,Hebbal,Super built-up Area,Ready To Move,108.0,94.11,13.89,12.86
+1691.0,3,3,1,563.6666666666666,Sarjapur Road,Super built-up Area,Ready To Move,98.0,111.96,-13.96,14.24
+1277.0,2,2,2,638.5,Subramanyapura,Built-up Area,Ready To Move,55.0,71.48,-16.48,29.96
+520.0,1,1,1,520.0,Chandapura,Super built-up Area,Under Construction,14.04,1.0,13.04,92.88
+2400.0,3,3,1,800.0,Other,Super built-up Area,Ready To Move,270.0,198.13,71.87,26.62
+1880.0,3,3,2,626.6666666666666,Subramanyapura,Super built-up Area,Ready To Move,110.0,126.31,-16.31,14.82
+1700.0,3,2,3,566.6666666666666,5th Phase JP Nagar,Built-up Area,Ready To Move,100.0,91.83,8.17,8.17
+1200.0,3,4,1,400.0,Kodigehalli,Plot Area,Ready To Move,156.0,92.9,63.1,40.45
+1005.0,2,2,1,502.5,Abbigere,Super built-up Area,Ready To Move,39.59,38.59,1.0,2.52
+1090.0,2,2,2,545.0,Battarahalli,Super built-up Area,Under Construction,38.37,40.41,-2.04,5.3
+1475.0,3,3,3,491.6666666666667,Shampura,Built-up Area,Ready To Move,78.0,76.66,1.34,1.72
+1600.0,2,2,1,800.0,Other,Plot Area,Ready To Move,160.0,139.43,20.57,12.86
+1462.0,3,3,3,487.3333333333333,Kothanur,Super built-up Area,Ready To Move,71.0,68.99,2.01,2.83
+1418.0,2,2,2,709.0,Thigalarapalya,Super built-up Area,Ready To Move,104.0,95.28,8.72,8.38
+1100.0,2,2,1,550.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,55.0,40.3,14.7,26.72
+1195.0,2,2,1,597.5,Whitefield,Super built-up Area,Ready To Move,70.0,67.65,2.35,3.36
+3430.0,4,6,0,857.5,Sarjapur Road,Super built-up Area,Ready To Move,228.5,273.25,-44.75,19.58
+2100.0,3,3,2,700.0,Other,Super built-up Area,Ready To Move,240.0,170.32,69.68,29.03
+950.0,2,2,1,475.0,Kasavanhalli,Super built-up Area,Ready To Move,39.0,47.4,-8.4,21.53
+1100.0,2,2,2,550.0,Sanjay nagar,Carpet Area,Ready To Move,98.0,79.45,18.55,18.93
+2130.0,4,4,0,532.5,Kanakapura,Built-up Area,Ready To Move,120.0,133.18,-13.18,10.98
+1230.0,2,2,1,615.0,Jakkur,Super built-up Area,Ready To Move,79.0,71.96,7.04,8.91
+1920.0,3,3,2,640.0,Iblur Village,Super built-up Area,Under Construction,150.0,124.46,25.54,17.03
+1200.0,2,2,3,600.0,JP Nagar,Super built-up Area,Ready To Move,78.0,71.71,6.29,8.07
+1850.0,3,4,3,616.6666666666666,Ambedkar Nagar,Super built-up Area,Ready To Move,139.0,117.88,21.12,15.2
+1555.0,3,3,2,518.3333333333334,Rayasandra,Super built-up Area,Ready To Move,75.17,73.76,1.41,1.87
+1151.0,2,2,2,575.5,Ramagondanahalli,Super built-up Area,Under Construction,43.6,59.29,-15.69,35.99
+1000.0,2,2,2,500.0,BTM 2nd Stage,Super built-up Area,Ready To Move,58.0,102.58,-44.58,76.87
+1050.0,2,2,1,525.0,Sarjapur Road,Super built-up Area,Ready To Move,63.5,60.31,3.19,5.02
+1200.0,2,2,0,600.0,TC Palaya,Plot Area,Ready To Move,60.0,78.68,-18.68,31.13
+1984.0,3,4,1,661.3333333333334,Sarjapur Road,Super built-up Area,Ready To Move,148.0,139.25,8.75,5.91
+1115.0,2,2,2,557.5,Kaikondrahalli,Super built-up Area,Ready To Move,50.0,64.61,-14.61,29.21
+4000.0,8,7,0,500.0,Chikkabanavar,Built-up Area,Ready To Move,110.0,271.99,-161.99,147.27
+1080.0,2,2,2,540.0,Dodda Nekkundi,Super built-up Area,Ready To Move,50.0,47.54,2.46,4.93
+1020.0,2,2,2,510.0,KR Puram,Super built-up Area,Ready To Move,39.0,33.35,5.65,14.5
+2400.0,4,3,2,600.0,Other,Plot Area,Ready To Move,200.0,206.28,-6.28,3.14
+1086.0,2,2,2,543.0,Kalyan nagar,Built-up Area,Ready To Move,44.5,54.97,-10.47,23.53
+2020.0,3,3,3,673.3333333333334,Other,Built-up Area,Ready To Move,270.0,158.44,111.56,41.32
+1418.0,2,2,2,709.0,Thigalarapalya,Super built-up Area,Ready To Move,105.0,95.28,9.72,9.25
+883.0,2,2,1,441.5,Kambipura,Super built-up Area,Ready To Move,45.0,42.98,2.02,4.5
+1100.0,2,2,3,550.0,AECS Layout,Super built-up Area,Ready To Move,45.0,55.02,-10.02,22.27
+812.0,2,2,1,406.0,5th Phase JP Nagar,Super built-up Area,Ready To Move,42.0,27.86,14.14,33.68
+1650.0,3,3,2,550.0,Other,Super built-up Area,Ready To Move,135.0,130.08,4.92,3.65
+1200.0,2,2,2,600.0,Lakshminarayana Pura,Super built-up Area,Ready To Move,75.0,78.93,-3.93,5.24
+1100.0,2,2,2,550.0,Other,Carpet Area,Ready To Move,70.0,85.77,-15.77,22.53
+1255.0,3,2,2,418.3333333333333,Subramanyapura,Super built-up Area,Ready To Move,79.0,69.32,9.68,12.25
+1350.0,3,3,0,450.0,Other,Super built-up Area,Ready To Move,75.0,105.2,-30.2,40.26
+900.0,2,2,2,450.0,Ananth Nagar,Super built-up Area,Under Construction,22.5,30.66,-8.16,36.26
+1600.0,4,3,1,400.0,Other,Plot Area,Ready To Move,172.0,130.72,41.28,24.0
+1525.0,3,2,3,508.3333333333333,Other,Super built-up Area,Ready To Move,122.0,116.84,5.16,4.23
+1475.0,2,2,2,737.5,Gubbalala,Super built-up Area,Ready To Move,80.0,80.91,-0.91,1.14
+705.0,1,1,0,705.0,Budigere,Super built-up Area,Under Construction,34.545,18.09,16.46,47.64
+660.0,2,2,0,330.0,9th Phase JP Nagar,Super built-up Area,Ready To Move,27.0,19.54,7.46,27.64
+1194.0,2,2,2,597.0,Haralur Road,Super built-up Area,Ready To Move,46.0,53.65,-7.65,16.62
+1200.0,3,3,1,400.0,Varthur,Plot Area,Under Construction,67.75,67.17,0.58,0.85
+1635.0,3,2,2,545.0,Kengeri Satellite Town,Super built-up Area,Ready To Move,78.0,94.52,-16.52,21.18
+945.0,2,2,1,472.5,Vidyaranyapura,Built-up Area,Ready To Move,40.0,36.53,3.47,8.68
+965.0,2,2,1,482.5,Thanisandra,Super built-up Area,Ready To Move,54.0,53.6,0.4,0.74
+1080.0,2,2,1,540.0,Kammasandra,Super built-up Area,Ready To Move,31.99,45.26,-13.27,41.48
+3600.0,4,4,2,900.0,Other,Super built-up Area,Ready To Move,365.0,308.15,56.85,15.58
+2800.0,4,4,2,700.0,Banashankari Stage VI,Plot Area,Ready To Move,89.0,174.64,-85.64,96.23
+1170.0,2,2,1,585.0,Hosur Road,Super built-up Area,Ready To Move,48.0,60.48,-12.48,26.0
+1870.0,3,3,3,623.3333333333334,Other,Built-up Area,Ready To Move,110.0,145.03,-35.03,31.84
+1183.0,2,2,1,591.5,Thanisandra,Super built-up Area,Under Construction,77.3,71.69,5.61,7.26
+1542.0,3,3,2,514.0,Other,Built-up Area,Ready To Move,98.0,116.67,-18.67,19.05
+395.0,1,1,1,395.0,Attibele,Built-up Area,Ready To Move,10.25,1.0,9.25,90.24
+1190.0,2,2,1,595.0,Other,Super built-up Area,Ready To Move,70.0,93.85,-23.85,34.07
+2145.0,3,3,3,715.0,Yelahanka,Super built-up Area,Under Construction,125.0,142.67,-17.67,14.13
+975.0,2,2,1,487.5,Chandapura,Super built-up Area,Under Construction,24.86,35.06,-10.2,41.02
+1192.5,2,2,0,596.25,KR Puram,Super built-up Area,Under Construction,51.22,49.88,1.34,2.62
+1752.12,3,3,2,584.04,Harlur,Super built-up Area,Ready To Move,133.0,121.52,11.48,8.63
+3815.0,3,3,1,1271.6666666666667,Cunningham Road,Super built-up Area,Under Construction,763.0,766.18,-3.18,0.42
+1788.0,3,3,2,596.0,Uttarahalli,Super built-up Area,Ready To Move,98.34,98.98,-0.64,0.65
+1090.0,1,2,1,1090.0,Electronic City,Built-up Area,Under Construction,31.48,33.26,-1.78,5.66
+1320.0,2,2,1,660.0,Hebbal,Super built-up Area,Under Construction,92.0,93.57,-1.57,1.71
+750.0,2,2,1,375.0,Whitefield,Super built-up Area,Under Construction,52.7,34.72,17.98,34.12
+1672.0,3,3,2,557.3333333333334,Other,Super built-up Area,Ready To Move,150.0,132.04,17.96,11.97
+1692.0,3,3,2,564.0,Yelahanka,Super built-up Area,Ready To Move,83.0,101.82,-18.82,22.67
+1110.0,2,2,2,555.0,Nagavara,Super built-up Area,Ready To Move,44.95,52.44,-7.49,16.66
+2400.0,2,2,2,1200.0,Other,Plot Area,Ready To Move,135.0,200.02,-65.02,48.16
+1270.0,3,2,1,423.3333333333333,Uttarahalli,Super built-up Area,Ready To Move,55.25,52.54,2.71,4.91
+1047.0,2,2,1,523.5,Kundalahalli,Super built-up Area,Ready To Move,82.62,76.12,6.5,7.86
+1693.0,3,3,2,564.3333333333334,Sarjapur Road,Super built-up Area,Ready To Move,125.0,111.16,13.84,11.07
+1095.0,3,2,2,365.0,Chandapura,Super built-up Area,Ready To Move,32.0,35.8,-3.8,11.87
+1820.0,3,3,2,606.6666666666666,Budigere,Super built-up Area,Ready To Move,93.0,112.17,-19.17,20.61
+2400.0,6,6,2,400.0,Indira Nagar,Plot Area,Ready To Move,475.0,280.31,194.69,40.99
+1270.0,2,2,1,635.0,Whitefield,Super built-up Area,Ready To Move,105.0,73.42,31.58,30.07
+2111.0,3,3,2,703.6666666666666,Neeladri Nagar,Super built-up Area,Ready To Move,103.0,131.25,-28.25,27.42
+1720.0,3,3,1,573.3333333333334,Domlur,Super built-up Area,Ready To Move,135.0,133.37,1.63,1.21
+3960.0,4,5,3,990.0,Hebbal,Super built-up Area,Under Construction,386.0,332.43,53.57,13.88
+1200.0,1,1,0,1200.0,Other,Built-up Area,Ready To Move,69.0,65.7,3.3,4.79
+1639.0,3,3,3,546.3333333333334,Seegehalli,Super built-up Area,Ready To Move,120.0,88.47,31.53,26.28
+1070.0,2,2,1,535.0,Electronic City,Built-up Area,Under Construction,57.0,52.66,4.34,7.61
+947.0,2,2,2,473.5,Devarachikkanahalli,Super built-up Area,Ready To Move,43.0,37.75,5.25,12.21
+1715.0,3,3,2,571.6666666666666,Other,Super built-up Area,Ready To Move,95.0,135.89,-40.89,43.04
+1880.0,3,3,3,626.6666666666666,Thanisandra,Super built-up Area,Ready To Move,120.0,126.74,-6.74,5.62
+3155.0,3,4,2,1051.6666666666667,Other,Super built-up Area,Ready To Move,370.0,265.76,104.24,28.17
+1070.0,2,2,1,535.0,Electronic City,Super built-up Area,Ready To Move,53.0,55.1,-2.1,3.97
+1800.0,4,4,1,450.0,Other,Super built-up Area,Ready To Move,145.0,136.91,8.09,5.58
+1280.0,3,2,2,426.6666666666667,Kenchenahalli,Super built-up Area,Ready To Move,69.0,72.83,-3.83,5.55
+1200.0,4,4,0,300.0,KR Puram,Built-up Area,Ready To Move,83.0,30.28,52.72,63.52
+1960.0,3,3,1,653.3333333333334,JP Nagar,Super built-up Area,Under Construction,138.0,139.12,-1.12,0.81
+2051.0,3,3,1,683.6666666666666,Padmanabhanagar,Super built-up Area,Under Construction,180.0,146.67,33.33,18.52
+500.0,1,1,0,500.0,Indira Nagar,Built-up Area,Ready To Move,70.0,133.58,-63.58,90.84
+1704.0,3,3,2,568.0,Vijayanagar,Super built-up Area,Under Construction,110.0,117.02,-7.02,6.38
+1725.0,3,2,2,575.0,5th Phase JP Nagar,Built-up Area,Ready To Move,100.0,95.04,4.96,4.96
+1100.0,2,2,1,550.0,Dodda Nekkundi,Super built-up Area,Ready To Move,41.16,50.05,-8.89,21.6
+1113.0,2,2,1,556.5,Bannerghatta,Super built-up Area,Under Construction,70.0,78.68,-8.68,12.4
+1424.0,2,2,2,712.0,Ambedkar Nagar,Super built-up Area,Ready To Move,90.0,80.68,9.32,10.35
+1350.0,3,3,2,450.0,Nagarbhavi,Plot Area,Ready To Move,150.0,113.03,36.97,24.65
+2700.0,4,4,2,675.0,8th Phase JP Nagar,Built-up Area,Ready To Move,130.0,173.88,-43.88,33.76
+1100.0,3,2,1,366.6666666666667,Vidyaranyapura,Super built-up Area,Ready To Move,75.0,46.06,28.94,38.59
+1115.0,2,2,2,557.5,KR Puram,Built-up Area,Ready To Move,33.45,36.91,-3.46,10.33
+2470.0,4,5,2,617.5,Hebbal,Super built-up Area,Under Construction,192.0,190.85,1.15,0.6
+1315.0,2,2,0,657.5,Hulimavu,Super built-up Area,Ready To Move,60.48,79.99,-19.51,32.26
+1630.0,3,3,2,543.3333333333334,Banashankari Stage V,Super built-up Area,Under Construction,51.35,78.62,-27.27,53.11
+1161.0,2,2,1,580.5,Hosa Road,Super built-up Area,Under Construction,55.15,65.48,-10.33,18.73
+1200.0,2,2,2,600.0,Munnekollal,Super built-up Area,Ready To Move,49.5,60.0,-10.5,21.21
+1175.0,2,2,2,587.5,Other,Super built-up Area,Under Construction,79.0,93.03,-14.03,17.76
+1070.0,2,2,1,535.0,Electronic City,Super built-up Area,Ready To Move,55.0,55.1,-0.1,0.19
+1280.0,2,2,1,640.0,Varthur,Super built-up Area,Ready To Move,65.0,61.8,3.2,4.92
+1100.0,2,2,0,550.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,46.0,74.53,-28.53,62.02
+1146.0,2,2,1,573.0,Marathahalli,Super built-up Area,Under Construction,69.0,63.67,5.33,7.72
+4200.0,6,6,0,700.0,Channasandra,Built-up Area,Ready To Move,180.0,308.36,-128.36,71.31
+1246.0,2,2,1,623.0,Domlur,Super built-up Area,Ready To Move,95.0,94.21,0.79,0.83
+1350.0,2,2,3,675.0,Other,Super built-up Area,Ready To Move,80.0,104.21,-24.21,30.27
+750.0,2,2,1,375.0,Kengeri,Super built-up Area,Ready To Move,35.5,29.87,5.63,15.86
+1750.0,3,3,2,583.3333333333334,Ardendale,Super built-up Area,Ready To Move,100.0,98.98,1.02,1.02
+1364.0,3,2,2,454.6666666666667,Sarjapur,Super built-up Area,Ready To Move,56.0,55.89,0.11,0.2
+2830.0,4,4,3,707.5,Whitefield,Built-up Area,Under Construction,161.0,204.48,-43.48,27.01
+1910.0,3,3,2,636.6666666666666,Whitefield,Super built-up Area,Ready To Move,161.0,126.75,34.25,21.28
+1290.0,2,2,1,645.0,Jakkur,Super built-up Area,Ready To Move,80.0,76.58,3.42,4.27
+1295.0,2,2,1,647.5,Dasarahalli,Super built-up Area,Ready To Move,65.0,67.87,-2.87,4.41
+1200.0,2,2,0,600.0,Other,Plot Area,Ready To Move,65.0,109.62,-44.62,68.65
+1065.0,2,2,1,532.5,Channasandra,Super built-up Area,Ready To Move,36.0,40.21,-4.21,11.69
+1351.0,1,2,1,1351.0,Hormavu,Super built-up Area,Ready To Move,53.0,38.29,14.71,27.76
+1936.0,3,3,0,645.3333333333334,Other,Plot Area,Ready To Move,110.0,171.63,-61.63,56.03
+1133.0,2,2,1,566.5,Hosa Road,Super built-up Area,Under Construction,52.0,63.32,-11.32,21.78
+1850.0,3,3,2,616.6666666666666,7th Phase JP Nagar,Super built-up Area,Ready To Move,150.0,134.6,15.4,10.27
+1288.0,3,2,1,429.3333333333333,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,70.0,50.97,19.03,27.19
+1719.0,3,3,3,573.0,Other,Super built-up Area,Ready To Move,95.0,135.27,-40.27,42.39
+2479.13,3,3,1,826.3766666666667,Other,Super built-up Area,Ready To Move,215.0,205.2,9.8,4.56
+1890.0,3,3,2,630.0,Yelahanka,Super built-up Area,Under Construction,108.0,120.84,-12.84,11.89
+1231.0,2,2,1,615.5,Hulimavu,Super built-up Area,Ready To Move,84.5,72.55,11.95,14.14
+510.0,1,1,1,510.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,22.0,1.0,21.0,95.45
+1480.0,2,2,1,740.0,9th Phase JP Nagar,Super built-up Area,Under Construction,80.0,82.97,-2.97,3.72
+1218.0,2,2,1,609.0,Bannerghatta Road,Super built-up Area,Ready To Move,73.0,68.66,4.34,5.95
+1724.0,3,3,1,574.6666666666666,Kundalahalli,Super built-up Area,Under Construction,146.0,132.26,13.74,9.41
+1088.0,2,2,2,544.0,Bellandur,Super built-up Area,Ready To Move,48.0,55.9,-7.9,16.45
+595.0,1,1,1,595.0,Other,Built-up Area,Ready To Move,42.0,40.82,1.18,2.81
+2093.0,4,4,2,523.25,Electronic City,Super built-up Area,Under Construction,134.0,135.77,-1.77,1.32
+1045.0,2,2,1,522.5,Jalahalli,Super built-up Area,Ready To Move,76.77,68.15,8.62,11.22
+2400.0,3,3,3,800.0,JP Nagar,Carpet Area,Ready To Move,196.0,175.04,20.96,10.7
+1754.0,3,3,2,584.6666666666666,Harlur,Super built-up Area,Ready To Move,135.0,121.69,13.31,9.86
+2400.0,5,3,3,480.0,Horamavu Agara,Plot Area,Ready To Move,80.0,159.03,-79.03,98.79
+1362.0,3,3,2,454.0,Gunjur,Super built-up Area,Ready To Move,62.63,59.64,2.99,4.78
+1100.0,2,2,2,550.0,5th Block Hbr Layout,Super built-up Area,Ready To Move,48.0,19.06,28.94,60.29
+950.0,2,2,1,475.0,Billekahalli,Super built-up Area,Ready To Move,58.11,52.01,6.1,10.5
+1608.0,2,2,2,804.0,Raja Rajeshwari Nagar,Super built-up Area,Under Construction,85.0,79.73,5.27,6.2
+1232.0,2,2,0,616.0,Hennur Road,Super built-up Area,Under Construction,69.61,71.3,-1.69,2.43
+1100.0,3,2,2,366.6666666666667,Vidyaranyapura,Super built-up Area,Ready To Move,72.0,45.09,26.91,37.38
+1400.0,3,3,3,466.6666666666667,Horamavu Agara,Built-up Area,Ready To Move,63.0,67.6,-4.6,7.31
+1100.0,2,2,1,550.0,Other,Super built-up Area,Ready To Move,70.0,86.92,-16.92,24.18
+1314.0,2,2,0,657.0,Rajaji Nagar,Plot Area,Ready To Move,225.0,257.93,-32.93,14.63
+1225.0,2,2,1,612.5,Hennur,Super built-up Area,Ready To Move,57.0,54.91,2.09,3.66
+1232.0,2,2,1,616.0,Other,Super built-up Area,Under Construction,94.28,98.39,-4.11,4.36
+1250.0,2,2,2,625.0,Hosur Road,Super built-up Area,Ready To Move,65.0,65.66,-0.66,1.02
+1420.0,3,3,2,473.3333333333333,7th Phase JP Nagar,Super built-up Area,Ready To Move,90.0,96.14,-6.14,6.82
+2400.0,3,2,1,800.0,Kumaraswami Layout,Built-up Area,Ready To Move,125.0,164.69,-39.69,31.75
+1434.0,3,2,1,478.0,Mahadevpura,Super built-up Area,Ready To Move,67.39,73.44,-6.05,8.97
+661.0,1,1,1,661.0,Uttarahalli,Super built-up Area,Under Construction,36.0,5.05,30.95,85.98
+1445.0,3,2,1,481.6666666666667,Hennur Road,Super built-up Area,Under Construction,83.0,84.88,-1.88,2.26
+1080.0,2,2,2,540.0,Jakkur,Super built-up Area,Ready To Move,60.0,59.45,0.55,0.92
+1725.0,3,3,2,575.0,Bannerghatta Road,Super built-up Area,Ready To Move,110.0,109.44,0.56,0.51
+1632.0,4,3,0,408.0,Bommenahalli,Built-up Area,Ready To Move,145.0,114.06,30.94,21.33
+1410.0,3,2,3,470.0,Babusapalaya,Super built-up Area,Ready To Move,65.0,61.58,3.42,5.25
+1520.0,3,2,3,506.6666666666667,Bannerghatta Road,Super built-up Area,Ready To Move,80.0,89.04,-9.04,11.3
+1180.0,2,2,2,590.0,Varthur,Super built-up Area,Under Construction,55.0,54.44,0.56,1.01
+1200.0,3,3,1,400.0,ITPL,Plot Area,Under Construction,56.12,41.89,14.23,25.35
+1342.0,2,2,1,671.0,Sarjapur Road,Built-up Area,Ready To Move,70.0,79.03,-9.03,12.9
+1075.0,3,2,1,358.3333333333333,Bisuvanahalli,Super built-up Area,Ready To Move,50.0,45.82,4.18,8.36
+1404.0,2,2,1,702.0,Vittasandra,Super built-up Area,Ready To Move,72.0,77.37,-5.37,7.46
+1789.0,3,3,3,596.3333333333334,NRI Layout,Built-up Area,Ready To Move,75.0,88.27,-13.27,17.69
+700.0,1,1,1,700.0,Marathahalli,Super built-up Area,Under Construction,38.0,21.93,16.07,42.29
+827.5,1,1,0,827.5,Yelahanka,Super built-up Area,Under Construction,42.535,24.03,18.51,43.51
+2264.0,3,3,1,754.6666666666666,Hennur Road,Built-up Area,Under Construction,159.0,155.46,3.54,2.23
+1850.0,3,3,2,616.6666666666666,Whitefield,Super built-up Area,Ready To Move,150.0,121.38,28.62,19.08
+1689.0,3,3,1,563.0,Hosur Road,Super built-up Area,Under Construction,103.0,104.02,-1.02,0.99
+1420.0,3,2,2,473.3333333333333,Kanakpura Road,Super built-up Area,Ready To Move,75.0,78.85,-3.85,5.13
+1010.0,2,2,1,505.0,Devanahalli,Built-up Area,Ready To Move,58.0,40.88,17.12,29.53
+1265.0,2,2,2,632.5,BTM 2nd Stage,Super built-up Area,Ready To Move,55.0,122.98,-67.98,123.59
+1192.0,2,2,2,596.0,Kengeri,Super built-up Area,Ready To Move,53.5,62.91,-9.41,17.58
+1287.0,3,3,1,429.0,Electronic City,Built-up Area,Ready To Move,55.0,65.32,-10.32,18.77
+1500.0,2,2,1,750.0,Malleshwaram,Super built-up Area,Ready To Move,140.0,220.73,-80.73,57.66
+924.0,2,2,2,462.0,Bellandur,Super built-up Area,Ready To Move,35.11,43.28,-8.17,23.26
+1567.0,2,3,0,783.5,Benson Town,Built-up Area,Ready To Move,140.0,260.98,-120.98,86.42
+1105.0,2,2,3,552.5,Varthur,Super built-up Area,Ready To Move,38.0,46.39,-8.39,22.07
+1056.0,2,2,1,528.0,Haralur Road,Built-up Area,Ready To Move,65.0,40.25,24.75,38.08
+1340.0,3,3,1,446.6666666666667,Kaggadasapura,Super built-up Area,Ready To Move,66.0,61.7,4.3,6.51
+1012.0,2,2,1,506.0,Bannerghatta Road,Super built-up Area,Ready To Move,45.0,52.8,-7.8,17.34
+1750.0,3,3,3,583.3333333333334,Benson Town,Super built-up Area,Ready To Move,150.0,277.86,-127.86,85.24
+1907.0,3,2,1,635.6666666666666,Other,Built-up Area,Ready To Move,200.0,149.2,50.8,25.4
+1247.0,2,2,2,623.5,Pattandur Agrahara,Super built-up Area,Ready To Move,62.35,62.97,-0.62,1.0
+1200.0,2,2,0,600.0,KR Puram,Plot Area,Ready To Move,75.0,63.18,11.82,15.76
+1050.0,2,2,2,525.0,Domlur,Super built-up Area,Ready To Move,85.0,78.15,6.85,8.05
+881.0,2,2,1,440.5,Marathahalli,Super built-up Area,Under Construction,48.06,43.28,4.78,9.94
+2666.0,3,4,1,888.6666666666666,Iblur Village,Super built-up Area,Ready To Move,200.0,191.93,8.07,4.04
+1140.0,2,2,2,570.0,HSR Layout,Super built-up Area,Ready To Move,46.0,51.14,-5.14,11.17
+1584.0,3,3,2,528.0,Begur Road,Super built-up Area,Ready To Move,65.0,72.35,-7.35,11.31
+1805.0,3,3,2,601.6666666666666,Benson Town,Built-up Area,Ready To Move,280.0,280.0,-0.0,0.0
+1881.0,3,3,2,627.0,Sarjapur Road,Super built-up Area,Ready To Move,145.0,127.97,17.03,11.74
+1299.0,2,2,1,649.5,Hebbal,Super built-up Area,Ready To Move,97.0,90.65,6.35,6.55
+1558.0,3,3,2,519.3333333333334,Whitefield,Built-up Area,Under Construction,90.0,92.82,-2.82,3.14
+1846.0,3,3,2,615.3333333333334,Sarjapur Road,Super built-up Area,Ready To Move,140.0,124.84,15.16,10.83
+1057.0,2,2,1,528.5,Kammasandra,Super built-up Area,Ready To Move,35.0,43.49,-8.49,24.25
+500.0,1,1,1,500.0,Other,Super built-up Area,Ready To Move,15.0,40.82,-25.82,172.13
+1525.0,3,2,2,508.3333333333333,Other,Super built-up Area,Ready To Move,91.48,117.81,-26.33,28.78
+800.0,2,3,1,400.0,Other,Plot Area,Ready To Move,59.5,78.95,-19.45,32.7
+1080.0,2,2,2,540.0,8th Phase JP Nagar,Super built-up Area,Under Construction,35.0,41.31,-6.31,18.04
+630.0,1,1,1,630.0,Electronic City,Super built-up Area,Under Construction,33.7,17.75,15.95,47.32
+1050.0,2,2,1,525.0,ISRO Layout,Built-up Area,Ready To Move,51.0,43.08,7.92,15.52
+1500.0,3,3,2,500.0,Kammasandra,Super built-up Area,Ready To Move,65.0,76.54,-11.54,17.75
+1140.0,2,2,2,570.0,Haralur Road,Built-up Area,Ready To Move,58.0,45.74,12.26,21.14
+1150.0,2,2,1,575.0,2nd Phase Judicial Layout,Super built-up Area,Ready To Move,40.25,43.48,-3.23,8.03
+1116.0,2,2,2,558.0,Electronic City Phase II,Super built-up Area,Under Construction,40.0,40.35,-0.35,0.88
+1027.0,2,2,1,513.5,Tumkur Road,Super built-up Area,Under Construction,60.0,64.14,-4.14,6.9
+1530.0,2,2,1,765.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,108.0,106.65,1.35,1.25
+1012.0,2,2,1,506.0,Bannerghatta Road,Super built-up Area,Ready To Move,44.0,52.8,-8.8,20.01
+1454.0,3,3,3,484.6666666666667,Kothanur,Super built-up Area,Ready To Move,71.5,68.28,3.22,4.51
+1200.0,3,2,1,400.0,Hosakerehalli,Plot Area,Ready To Move,100.0,131.19,-31.19,31.19
+850.0,1,1,0,850.0,Other,Built-up Area,Ready To Move,50.0,51.87,-1.87,3.74
+1133.0,2,2,1,566.5,Harlur,Built-up Area,Ready To Move,55.0,68.02,-13.02,23.67
+1173.0,2,2,1,586.5,Whitefield,Super built-up Area,Under Construction,77.0,67.27,9.73,12.64
+1140.0,2,2,2,570.0,HSR Layout,Super built-up Area,Ready To Move,46.0,51.14,-5.14,11.17
+1200.0,2,2,1,600.0,Vidyaranyapura,Super built-up Area,Ready To Move,42.0,59.9,-17.9,42.63
+1360.0,2,2,3,680.0,Billekahalli,Super built-up Area,Ready To Move,110.0,81.61,28.39,25.81
+1100.0,2,2,1,550.0,Hennur,Built-up Area,Ready To Move,60.0,41.54,18.46,30.77
+1485.0,3,2,2,495.0,Marathahalli,Built-up Area,Ready To Move,90.0,82.38,7.62,8.46
+1240.0,2,2,2,620.0,Kanakpura Road,Built-up Area,Ready To Move,65.0,63.4,1.6,2.47
+2000.0,3,3,3,666.6666666666666,Gubbalala,Super built-up Area,Ready To Move,125.0,126.51,-1.51,1.21
+1767.0,3,3,1,589.0,Bellandur,Super built-up Area,Ready To Move,103.0,112.39,-9.39,9.11
+1070.0,2,2,1,535.0,Channasandra,Super built-up Area,Ready To Move,38.0,40.59,-2.59,6.83
+1410.0,2,2,2,705.0,Gottigere,Super built-up Area,Ready To Move,45.0,64.21,-19.21,42.7
+1035.0,2,2,1,517.5,KR Puram,Built-up Area,Ready To Move,40.5,31.72,8.78,21.67
+1644.0,3,3,2,548.0,Electronic City,Super built-up Area,Under Construction,92.59,101.34,-8.75,9.45
+1250.0,2,2,1,625.0,Kogilu,Super built-up Area,Ready To Move,55.55,67.38,-11.83,21.29
+1490.0,3,3,0,496.6666666666667,Hoodi,Built-up Area,Ready To Move,85.0,85.73,-0.73,0.85
+1215.0,2,2,3,607.5,Kaggadasapura,Carpet Area,Ready To Move,43.0,52.02,-9.02,20.97
+4000.0,10,12,3,400.0,Neeladri Nagar,Super built-up Area,Ready To Move,160.0,239.75,-79.75,49.85
+665.0,1,1,1,665.0,Binny Pete,Super built-up Area,Under Construction,46.08,59.17,-13.09,28.4
+960.0,2,2,1,480.0,Subramanyapura,Super built-up Area,Ready To Move,55.0,51.81,3.19,5.8
+1210.0,2,2,1,605.0,Panathur,Super built-up Area,Under Construction,77.0,77.69,-0.69,0.9
+1500.0,2,2,1,750.0,Hoodi,Built-up Area,Ready To Move,84.0,85.71,-1.71,2.04
+1194.0,2,2,1,597.0,BEML Layout,Super built-up Area,Ready To Move,65.0,76.18,-11.18,17.2
+2422.0,4,4,2,605.5,Ardendale,Super built-up Area,Ready To Move,160.0,155.4,4.6,2.87
+1019.0,2,2,2,509.5,Marathahalli,Super built-up Area,Ready To Move,49.85,51.62,-1.77,3.54
+1125.0,2,2,2,562.5,Nagavara,Super built-up Area,Ready To Move,44.5,53.59,-9.09,20.44
+1787.0,3,3,2,595.6666666666666,Sarjapur Road,Super built-up Area,Under Construction,98.29,120.88,-22.59,22.98
+1320.0,3,2,2,440.0,Chikkabanavar,Super built-up Area,Ready To Move,46.0,65.66,-19.66,42.73
+1192.0,2,2,3,596.0,6th Phase JP Nagar,Super built-up Area,Ready To Move,75.0,74.31,0.69,0.92
+3520.0,3,5,2,1173.3333333333333,Hebbal,Super built-up Area,Ready To Move,240.0,287.9,-47.9,19.96
+825.0,1,1,1,825.0,Whitefield,Super built-up Area,Ready To Move,44.9,27.08,17.82,39.7
+1300.0,3,2,1,433.3333333333333,Uttarahalli,Super built-up Area,Ready To Move,55.0,55.22,-0.22,0.4
+2180.0,3,3,2,726.6666666666666,Other,Super built-up Area,Ready To Move,285.0,177.48,107.52,37.73
+1376.0,4,4,1,344.0,Other,Plot Area,Ready To Move,156.0,110.37,45.63,29.25
+1477.0,3,2,1,492.3333333333333,Kanakapura,Super built-up Area,Under Construction,69.5,83.28,-13.78,19.83
+1070.0,2,2,1,535.0,Electronic City,Super built-up Area,Ready To Move,60.0,55.1,4.9,8.16
+2650.0,4,4,2,662.5,Haralur Road,Plot Area,Ready To Move,198.0,191.75,6.25,3.16
+1152.0,2,2,1,576.0,Mahadevpura,Super built-up Area,Ready To Move,54.0,53.71,0.29,0.53
+410.0,1,1,1,410.0,Kengeri Satellite Town,Super built-up Area,Ready To Move,15.0,4.13,10.87,72.45
+1204.0,2,2,2,602.0,KR Puram,Super built-up Area,Ready To Move,58.0,47.51,10.49,18.09
+3900.0,4,5,2,975.0,Cooke Town,Super built-up Area,Ready To Move,415.0,371.29,43.71,10.53
+3100.0,3,3,2,1033.3333333333333,Frazer Town,Super built-up Area,Ready To Move,400.0,287.36,112.64,28.16
+1152.0,2,2,1,576.0,Marathahalli,Super built-up Area,Under Construction,56.0,64.14,-8.14,14.53
+1196.0,2,2,2,598.0,BTM Layout,Super built-up Area,Ready To Move,56.81,59.92,-3.11,5.47
+1170.0,2,2,2,585.0,Other,Super built-up Area,Ready To Move,68.0,91.34,-23.34,34.32
+2273.0,3,4,3,757.6666666666666,Prithvi Layout,Plot Area,Ready To Move,220.0,179.09,40.91,18.59
+1007.0,2,2,1,503.5,Balagere,Super built-up Area,Under Construction,68.0,67.62,0.38,0.55
+1260.0,2,2,2,630.0,Bannerghatta Road,Super built-up Area,Ready To Move,70.0,70.91,-0.91,1.31
+1050.0,2,2,2,525.0,Hoodi,Super built-up Area,Ready To Move,50.0,53.86,-3.86,7.72
+1750.0,3,3,3,583.3333333333334,Munnekollal,Super built-up Area,Ready To Move,86.5,104.4,-17.9,20.69
+1345.0,3,2,1,448.3333333333333,Uttarahalli,Super built-up Area,Ready To Move,57.0,59.24,-2.24,3.94
+1826.0,3,3,2,608.6666666666666,Sarjapur Road,Super built-up Area,Ready To Move,130.0,123.05,6.95,5.34
+750.0,2,2,0,375.0,KR Puram,Built-up Area,Ready To Move,40.0,10.77,29.23,73.08
+1650.0,3,3,3,550.0,Haralur Road,Super built-up Area,Ready To Move,100.0,89.57,10.43,10.43
+4750.0,4,5,2,1187.5,Other,Super built-up Area,Ready To Move,600.0,419.26,180.74,30.12
+300.0,1,1,1,300.0,Nagarbhavi,Carpet Area,Ready To Move,20.0,28.49,-8.49,42.45
+1330.0,3,2,1,443.3333333333333,Uttarahalli,Super built-up Area,Ready To Move,57.0,57.9,-0.9,1.58
+1150.0,2,2,1,575.0,Garudachar Palya,Super built-up Area,Ready To Move,52.5,55.43,-2.93,5.58
+1482.0,3,2,1,494.0,Hennur Road,Super built-up Area,Under Construction,92.0,88.19,3.81,4.15
+1291.0,2,2,1,645.5,Jakkur,Super built-up Area,Ready To Move,75.0,76.66,-1.66,2.21
+2180.0,3,3,2,726.6666666666666,Domlur,Built-up Area,Under Construction,285.0,171.09,113.91,39.97
+1600.0,3,3,1,533.3333333333334,Cox Town,Super built-up Area,Ready To Move,150.0,121.66,28.34,18.9
+1395.0,3,2,3,465.0,Varthur,Super built-up Area,Ready To Move,79.0,66.24,12.76,16.16
+1000.0,2,2,1,500.0,Ramamurthy Nagar,Super built-up Area,Ready To Move,62.0,39.99,22.01,35.5
+1756.0,3,3,2,585.3333333333334,Horamavu Agara,Super built-up Area,Under Construction,92.0,105.48,-13.48,14.65
+2144.6,3,4,2,714.8666666666667,Hegde Nagar,Super built-up Area,Ready To Move,145.0,152.1,-7.1,4.9
+1267.0,2,2,1,633.5,Whitefield,Super built-up Area,Ready To Move,90.33,73.19,17.14,18.97
+1665.0,3,3,2,555.0,Mallasandra,Super built-up Area,Ready To Move,86.91,101.59,-14.68,16.9
+1639.0,3,3,2,546.3333333333334,Whitefield,Super built-up Area,Under Construction,107.0,103.82,3.18,2.97
+812.0,2,2,2,406.0,Hebbal,Super built-up Area,Under Construction,55.0,53.51,1.49,2.71
+1243.0,2,2,2,621.5,Haralur Road,Super built-up Area,Ready To Move,46.0,57.42,-11.42,24.82
+992.0,2,2,2,496.0,Ananth Nagar,Super built-up Area,Under Construction,24.8,37.74,-12.94,52.17
+1349.0,2,2,1,674.5,Hebbal,Super built-up Area,Ready To Move,98.0,94.5,3.5,3.58
+1275.0,3,2,2,425.0,7th Phase JP Nagar,Built-up Area,Ready To Move,88.0,78.33,9.67,10.98
+4500.0,9,9,2,500.0,Other,Carpet Area,Ready To Move,500.0,346.93,153.07,30.61
+2600.0,3,3,1,866.6666666666666,Cooke Town,Plot Area,Ready To Move,375.0,263.39,111.61,29.76
+1200.0,2,2,2,600.0,Marathahalli,Super built-up Area,Ready To Move,52.0,65.54,-13.54,26.05
+540.0,1,1,0,540.0,Other,Plot Area,Ready To Move,22.0,57.4,-35.4,160.92
+1140.0,2,2,2,570.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,44.0,42.41,1.59,3.62
+1535.0,3,3,2,511.6666666666667,Kudlu Gate,Super built-up Area,Ready To Move,86.0,82.64,3.36,3.91
+1200.0,2,2,1,600.0,Margondanahalli,Plot Area,Ready To Move,65.0,72.4,-7.4,11.39
+1800.0,1,1,1,1800.0,Other,Super built-up Area,Ready To Move,200.0,92.18,107.82,53.91
+1458.0,3,2,2,486.0,Other,Super built-up Area,Ready To Move,87.0,111.82,-24.82,28.53
+1350.0,3,3,2,450.0,Electronic City,Super built-up Area,Ready To Move,66.0,73.73,-7.73,11.72
+1055.0,2,2,2,527.5,Nagarbhavi,Super built-up Area,Ready To Move,55.0,78.24,-23.24,42.25
+1007.0,2,2,1,503.5,Balagere,Built-up Area,Ready To Move,67.0,62.56,4.44,6.62
+1350.0,2,2,1,675.0,Other,Plot Area,Ready To Move,110.0,120.19,-10.19,9.26
+884.0,2,1,0,442.0,Konanakunte,Built-up Area,Ready To Move,58.0,57.06,0.94,1.63
+1128.0,2,2,2,564.0,Thubarahalli,Super built-up Area,Ready To Move,75.0,58.22,16.78,22.37
+1009.0,2,2,2,504.5,HSR Layout,Super built-up Area,Ready To Move,56.0,41.06,14.94,26.68
+1470.0,3,2,2,490.0,BTM Layout,Super built-up Area,Ready To Move,99.0,79.47,19.53,19.72
+1918.0,3,3,2,639.3333333333334,Iblur Village,Super built-up Area,Ready To Move,129.0,122.97,6.03,4.68
+1415.0,2,2,3,707.5,Other,Built-up Area,Ready To Move,110.0,105.46,4.54,4.13
+3205.0,4,4,2,801.25,Hosakerehalli,Super built-up Area,Ready To Move,300.0,297.8,2.2,0.73
+1015.0,2,2,1,507.5,Electronics City Phase 1,Built-up Area,Ready To Move,56.0,46.15,9.85,17.6
+2050.0,3,3,2,683.3333333333334,Hennur Road,Super built-up Area,Ready To Move,120.0,137.79,-17.79,14.82
+1760.0,3,3,2,586.6666666666666,Bhoganhalli,Super built-up Area,Ready To Move,127.0,112.02,14.98,11.8
+1390.0,3,2,2,463.3333333333333,Uttarahalli,Super built-up Area,Ready To Move,62.55,62.29,0.26,0.41
+600.0,1,1,0,600.0,Other,Plot Area,Ready To Move,50.0,59.77,-9.77,19.55
+1636.0,2,2,2,818.0,Battarahalli,Super built-up Area,Ready To Move,82.89,81.11,1.78,2.15
+1050.0,2,2,3,525.0,OMBR Layout,Super built-up Area,Ready To Move,48.0,73.19,-25.19,52.48
+1295.0,2,2,2,647.5,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,70.0,54.34,15.66,22.38
+420.0,1,1,1,420.0,Attibele,Built-up Area,Ready To Move,17.0,1.0,16.0,94.12
+1724.0,3,3,1,574.6666666666666,Kundalahalli,Super built-up Area,Under Construction,146.0,132.26,13.74,9.41
+1350.0,2,2,0,675.0,Other,Plot Area,Ready To Move,90.0,121.16,-31.16,34.63
+1065.0,2,2,1,532.5,Hennur Road,Super built-up Area,Ready To Move,42.6,56.17,-13.57,31.84
+1143.0,2,2,1,571.5,Other,Super built-up Area,Ready To Move,62.0,90.23,-28.23,45.53
+1080.0,2,2,1,540.0,Devanahalli,Super built-up Area,Ready To Move,52.0,50.01,1.99,3.82
+658.0,1,1,0,658.0,Devanahalli,Super built-up Area,Under Construction,26.91,13.98,12.93,48.07
+400.0,1,1,1,400.0,Attibele,Built-up Area,Ready To Move,14.0,1.0,13.0,92.86
+1350.0,3,2,2,450.0,Other,Super built-up Area,Ready To Move,140.0,102.16,37.84,27.03
+1280.0,4,4,1,320.0,Other,Built-up Area,Ready To Move,115.0,83.41,31.59,27.47
+1275.0,2,2,3,637.5,Other,Built-up Area,Ready To Move,69.0,94.69,-25.69,37.23
+2700.0,3,3,0,900.0,HAL 2nd Stage,Plot Area,Ready To Move,500.0,357.67,142.33,28.47
+1020.0,2,2,1,510.0,Abbigere,Super built-up Area,Ready To Move,41.82,39.74,2.08,4.96
+1584.01,3,3,1,528.0033333333333,Hegde Nagar,Super built-up Area,Ready To Move,104.0,101.86,2.14,2.06
+1243.0,2,2,2,621.5,Haralur Road,Super built-up Area,Ready To Move,46.0,57.42,-11.42,24.82
+1470.0,2,2,2,735.0,Indira Nagar,Super built-up Area,Ready To Move,170.0,209.96,-39.96,23.51
+7500.0,4,4,2,1875.0,Other,Plot Area,Under Construction,900.0,696.62,203.38,22.6
+1370.0,2,2,2,685.0,Harlur,Built-up Area,Ready To Move,88.0,85.28,2.72,3.09
+665.0,1,1,2,665.0,LB Shastri Nagar,Super built-up Area,Ready To Move,32.0,15.33,16.67,52.09
+905.0,1,1,1,905.0,Whitefield,Built-up Area,Under Construction,52.0,27.79,24.21,46.55
+2650.0,4,4,2,662.5,Shampura,Built-up Area,Ready To Move,150.0,180.46,-30.46,20.31
+3122.0,4,6,2,780.5,Thigalarapalya,Super built-up Area,Ready To Move,245.0,249.46,-4.46,1.82
+1522.0,3,3,2,507.3333333333333,9th Phase JP Nagar,Super built-up Area,Under Construction,90.0,85.44,4.56,5.07
+876.0,2,2,2,438.0,Chandapura,Super built-up Area,Under Construction,28.47,26.47,2.0,7.04
+910.0,2,2,1,455.0,Electronic City,Super built-up Area,Ready To Move,40.0,42.79,-2.79,6.97
+2180.0,3,3,2,726.6666666666666,1st Phase JP Nagar,Super built-up Area,Ready To Move,210.0,182.75,27.25,12.97
+1000.0,2,2,3,500.0,Cox Town,Super built-up Area,Ready To Move,58.0,72.36,-14.36,24.75
+1194.0,2,2,2,597.0,Parappana Agrahara,Super built-up Area,Ready To Move,46.0,50.14,-4.14,9.0
+1295.0,2,2,3,647.5,Whitefield,Super built-up Area,Ready To Move,78.5,73.4,5.1,6.5
+1200.0,3,2,0,400.0,Seegehalli,Plot Area,Ready To Move,62.0,65.07,-3.07,4.96
+3000.0,3,3,0,1000.0,Other,Plot Area,Ready To Move,250.0,266.79,-16.79,6.72
+1309.0,2,2,1,654.5,Haralur Road,Super built-up Area,Ready To Move,82.0,63.47,18.53,22.6
+1550.0,3,3,3,516.6666666666666,Other,Super built-up Area,Under Construction,110.0,121.47,-11.47,10.43
+1175.0,2,2,2,587.5,Lakshminarayana Pura,Super built-up Area,Ready To Move,75.0,77.0,-2.0,2.67
+1103.0,2,2,2,551.5,Yelachenahalli,Built-up Area,Ready To Move,55.0,54.13,0.87,1.57
+1787.0,3,3,2,595.6666666666666,Kothanur,Super built-up Area,Ready To Move,120.0,99.03,20.97,17.47
+1480.0,3,3,2,493.3333333333333,Other,Super built-up Area,Ready To Move,90.0,114.87,-24.87,27.64
+1093.0,2,2,2,546.5,Thanisandra,Super built-up Area,Ready To Move,72.0,62.48,9.52,13.23
+1125.0,2,1,2,562.5,Uttarahalli,Built-up Area,Ready To Move,45.0,39.59,5.41,12.02
+3300.0,5,5,2,660.0,Hosur Road,Built-up Area,Ready To Move,240.0,237.43,2.57,1.07
+1043.0,2,2,2,521.5,LB Shastri Nagar,Carpet Area,Ready To Move,55.0,50.35,4.65,8.45
+3560.0,4,5,3,890.0,Hulimavu,Super built-up Area,Under Construction,318.0,281.3,36.7,11.54
+1105.0,2,2,1,552.5,Babusapalaya,Built-up Area,Ready To Move,40.0,38.59,1.41,3.53
+2900.0,4,4,2,725.0,Frazer Town,Super built-up Area,Ready To Move,325.0,268.78,56.22,17.3
+1113.0,2,2,1,556.5,Kudlu Gate,Super built-up Area,Under Construction,50.0,52.08,-2.08,4.17
+1475.0,3,2,2,491.6666666666667,Begur,Built-up Area,Ready To Move,74.0,66.06,7.94,10.74
+1168.0,3,2,1,389.3333333333333,Hegde Nagar,Super built-up Area,Ready To Move,68.0,63.56,4.44,6.52
+550.0,1,1,1,550.0,Doddathoguru,Super built-up Area,Ready To Move,17.0,4.32,12.68,74.62
+1810.0,3,3,3,603.3333333333334,Other,Built-up Area,Ready To Move,118.0,139.66,-21.66,18.36
+1175.0,2,2,1,587.5,Uttarahalli,Super built-up Area,Ready To Move,47.0,49.25,-2.25,4.79
+900.0,2,2,2,450.0,Electronic City Phase II,Super built-up Area,Ready To Move,32.5,22.42,10.08,31.02
+1827.0,3,3,3,609.0,Other,Super built-up Area,Ready To Move,100.0,144.93,-44.93,44.93
+1680.0,3,3,2,560.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,120.0,119.39,0.61,0.51
+1282.0,2,2,2,641.0,Sarjapur Road,Super built-up Area,Ready To Move,72.0,77.19,-5.19,7.21
+1140.0,2,2,2,570.0,HSR Layout,Super built-up Area,Ready To Move,46.0,51.14,-5.14,11.17
+2000.0,3,3,3,666.6666666666666,Other,Super built-up Area,Ready To Move,200.0,160.4,39.6,19.8
+1157.0,2,2,1,578.5,JP Nagar,Super built-up Area,Ready To Move,73.0,70.35,2.65,3.63
+1775.0,3,3,3,591.6666666666666,Nehru Nagar,Super built-up Area,Ready To Move,110.0,98.29,11.71,10.65
+1765.0,3,3,2,588.3333333333334,7th Phase JP Nagar,Super built-up Area,Ready To Move,118.0,127.0,-9.0,7.62
+1200.0,2,2,2,600.0,Dodda Nekkundi,Super built-up Area,Ready To Move,71.0,56.77,14.23,20.04
+1400.0,3,3,2,466.6666666666667,Kaval Byrasandra,Super built-up Area,Ready To Move,75.0,78.47,-3.47,4.62
+2700.0,2,2,2,1350.0,Other,Plot Area,Ready To Move,150.0,223.1,-73.1,48.73
+1200.0,3,3,1,400.0,Varthur,Plot Area,Under Construction,68.38,67.17,1.21,1.76
+4000.0,4,4,2,1000.0,Whitefield,Plot Area,Ready To Move,330.0,333.87,-3.87,1.17
+1595.0,3,3,2,531.6666666666666,Other,Built-up Area,Under Construction,115.0,122.72,-7.72,6.71
+1790.0,3,3,0,596.6666666666666,Kothanur,Built-up Area,Ready To Move,97.0,97.5,-0.5,0.51
+1222.0,2,2,2,611.0,Banaswadi,Super built-up Area,Ready To Move,80.0,68.07,11.93,14.92
+1500.0,3,3,1,500.0,Anjanapura,Plot Area,Under Construction,121.0,87.22,33.78,27.92
+1353.0,3,2,2,451.0,Other,Super built-up Area,Ready To Move,110.0,102.43,7.57,6.88
+1200.0,2,2,2,600.0,Bannerghatta,Super built-up Area,Ready To Move,73.2,83.09,-9.89,13.51
+1976.0,3,3,2,658.6666666666666,Haralur Road,Built-up Area,Ready To Move,92.0,115.94,-23.94,26.03
+940.0,2,2,1,470.0,Other,Built-up Area,Ready To Move,56.0,70.86,-14.86,26.53
+2350.0,3,4,3,783.3333333333334,Frazer Town,Super built-up Area,Ready To Move,285.0,220.39,64.61,22.67
+674.0,2,1,1,337.0,Chandapura,Super built-up Area,Under Construction,19.9,10.81,9.09,45.68
+2062.0,4,3,2,515.5,Ardendale,Super built-up Area,Ready To Move,140.0,119.87,20.13,14.38
+2292.0,3,4,1,764.0,Koramangala,Super built-up Area,Ready To Move,275.0,244.6,30.4,11.05
+1100.0,2,2,2,550.0,KR Puram,Super built-up Area,Ready To Move,45.0,39.5,5.5,12.22
+1468.0,2,2,1,734.0,Other,Super built-up Area,Ready To Move,140.0,115.24,24.76,17.68
+1125.0,2,2,1,562.5,Banashankari,Built-up Area,Ready To Move,63.0,56.0,7.0,11.12
+985.0,2,2,1,492.5,Other,Super built-up Area,Ready To Move,55.0,78.07,-23.07,41.95
+1010.0,2,2,1,505.0,Gottigere,Super built-up Area,Ready To Move,35.0,34.41,0.59,1.69
+1124.0,2,2,1,562.0,Sarjapur,Super built-up Area,Ready To Move,30.35,41.24,-10.89,35.89
+1080.0,2,2,2,540.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,75.0,71.04,3.96,5.28
+883.0,2,2,1,441.5,Kambipura,Super built-up Area,Ready To Move,45.0,42.98,2.02,4.5
+1250.0,3,3,2,416.6666666666667,Other,Built-up Area,Ready To Move,139.0,90.55,48.45,34.86
+1270.0,2,2,1,635.0,Sahakara Nagar,Super built-up Area,Ready To Move,69.85,79.63,-9.78,14.0
+1425.0,2,2,2,712.5,Hoodi,Built-up Area,Ready To Move,80.0,78.97,1.03,1.29
+1020.0,2,2,1,510.0,Banashankari,Super built-up Area,Ready To Move,42.83,51.67,-8.84,20.63
+1660.0,3,3,2,553.3333333333334,Jakkur,Super built-up Area,Ready To Move,104.0,106.01,-2.01,1.93
+2448.0,3,3,2,816.0,Rajaji Nagar,Super built-up Area,Ready To Move,400.0,340.98,59.02,14.76
+1139.0,2,2,2,569.5,Budigere,Super built-up Area,Ready To Move,56.85,55.83,1.02,1.79
+1250.0,2,2,2,625.0,Whitefield,Super built-up Area,Ready To Move,82.0,70.91,11.09,13.53
+1592.0,3,3,1,530.6666666666666,Sarjapur Road,Super built-up Area,Under Construction,91.0,104.41,-13.41,14.74
+1160.0,2,2,1,580.0,Margondanahalli,Plot Area,Ready To Move,65.0,69.32,-4.32,6.65
+1136.0,2,2,1,568.0,Bannerghatta Road,Super built-up Area,Ready To Move,48.0,62.35,-14.35,29.89
+1430.0,2,2,2,715.0,Kanakpura Road,Super built-up Area,Ready To Move,78.0,81.77,-3.77,4.83
+861.0,2,2,1,430.5,Gollarapalya Hosahalli,Built-up Area,Ready To Move,34.5,25.65,8.85,25.64
+1013.0,2,2,2,506.5,Other,Super built-up Area,Ready To Move,60.0,79.25,-19.25,32.09
+2087.01,3,4,2,695.6700000000001,Hegde Nagar,Super built-up Area,Ready To Move,135.0,146.95,-11.95,8.85
+1450.0,3,2,1,483.3333333333333,7th Phase JP Nagar,Super built-up Area,Ready To Move,100.0,98.71,1.29,1.29
+2100.0,4,3,2,525.0,Other,Built-up Area,Ready To Move,280.0,159.8,120.2,42.93
+1200.0,2,2,1,600.0,Other,Plot Area,Ready To Move,76.0,108.65,-32.65,42.96
+913.0,2,2,1,456.5,Sarjapur,Super built-up Area,Ready To Move,32.0,25.01,6.99,21.85
+2800.0,4,4,2,700.0,Brookefield,Plot Area,Ready To Move,240.0,229.45,10.55,4.4
+1032.0,2,2,2,516.0,Sahakara Nagar,Built-up Area,Ready To Move,45.0,56.59,-11.59,25.75
+1280.0,3,3,1,426.6666666666667,Bommasandra,Super built-up Area,Under Construction,50.0,56.09,-6.09,12.18
+1375.0,2,2,1,687.5,Dasarahalli,Super built-up Area,Ready To Move,60.0,74.02,-14.02,23.37
+1232.0,2,2,2,616.0,Hennur Road,Super built-up Area,Under Construction,89.0,69.35,19.65,22.08
+2800.0,4,4,3,700.0,Other,Super built-up Area,Ready To Move,365.0,230.64,134.36,36.81
+1200.0,2,2,2,600.0,Other,Plot Area,Ready To Move,150.0,107.67,42.33,28.22
+1532.5,3,3,0,510.8333333333333,Bannerghatta Road,Super built-up Area,Under Construction,84.29,95.48,-11.19,13.28
+1047.0,2,2,1,523.5,Kundalahalli,Super built-up Area,Under Construction,89.0,77.44,11.56,12.99
+400.0,1,1,1,400.0,Attibele,Super built-up Area,Ready To Move,10.0,2.05,7.95,79.48
+1222.0,2,2,1,611.0,Gottigere,Super built-up Area,Ready To Move,63.0,50.72,12.28,19.49
+3385.0,4,4,1,846.25,Hoodi,Built-up Area,Under Construction,220.0,257.87,-37.87,17.22
+1700.0,3,3,3,566.6666666666666,Sarjapur Road,Super built-up Area,Ready To Move,108.0,110.81,-2.81,2.6
+1197.0,2,2,1,598.5,Harlur,Built-up Area,Ready To Move,82.0,72.94,9.06,11.05
+1149.0,2,2,1,574.5,Lakshminarayana Pura,Super built-up Area,Ready To Move,75.0,75.98,-0.98,1.3
+1060.0,3,3,1,353.3333333333333,Other,Super built-up Area,Ready To Move,62.0,78.28,-16.28,26.27
+1125.0,2,2,2,562.5,Ramagondanahalli,Super built-up Area,Ready To Move,75.0,55.98,19.02,25.36
+1740.0,3,3,1,580.0,Binny Pete,Super built-up Area,Under Construction,150.0,150.93,-0.93,0.62
+645.0,1,1,1,645.0,Chandapura,Super built-up Area,Under Construction,16.45,4.3,12.15,73.85
+1445.0,3,2,2,481.6666666666667,Begur,Super built-up Area,Under Construction,47.1,68.43,-21.33,45.3
+1754.0,3,3,2,584.6666666666666,Harlur,Super built-up Area,Ready To Move,124.0,121.69,2.31,1.87
+1130.0,2,2,2,565.0,Bannerghatta Road,Super built-up Area,Ready To Move,78.0,60.91,17.09,21.91
+1730.0,3,3,3,576.6666666666666,Cox Town,Super built-up Area,Ready To Move,140.0,131.33,8.67,6.19
+829.0,2,2,1,414.5,Sarjapura - Attibele Road,Super built-up Area,Under Construction,22.8,10.77,12.03,52.74
+1260.0,2,2,3,630.0,Koramangala,Built-up Area,Ready To Move,100.0,148.58,-48.58,48.58
+1200.0,2,2,2,600.0,Amruthahalli,Super built-up Area,Ready To Move,55.0,63.71,-8.71,15.83
+550.0,1,1,1,550.0,Attibele,Super built-up Area,Ready To Move,11.5,7.98,3.52,30.62
+985.0,2,2,2,492.5,Kengeri Satellite Town,Super built-up Area,Ready To Move,42.0,43.97,-1.97,4.69
+1165.0,2,2,1,582.5,Old Madras Road,Super built-up Area,Under Construction,51.42,51.93,-0.51,0.99
+1843.0,3,3,2,614.3333333333334,Kanakpura Road,Super built-up Area,Ready To Move,96.2,117.76,-21.56,22.41
+3875.0,3,3,2,1291.6666666666667,Cunningham Road,Super built-up Area,Ready To Move,800.0,769.26,30.74,3.84
+2225.0,4,4,0,556.25,Electronic City Phase II,Super built-up Area,Under Construction,98.88,131.72,-32.84,33.21
+1418.0,2,2,2,709.0,Thigalarapalya,Super built-up Area,Ready To Move,103.0,95.28,7.72,7.49
+1205.0,2,2,1,602.5,Bhoganhalli,Super built-up Area,Under Construction,68.32,68.41,-0.09,0.14
+1065.0,2,2,1,532.5,Kundalahalli,Built-up Area,Ready To Move,70.0,73.76,-3.76,5.37
+1210.0,2,2,1,605.0,Balagere,Super built-up Area,Ready To Move,72.0,81.94,-9.94,13.8
+650.0,1,1,2,650.0,Yelahanka New Town,Built-up Area,Ready To Move,33.0,16.61,16.39,49.67
+2357.0,3,3,2,785.6666666666666,Other,Built-up Area,Ready To Move,151.0,189.56,-38.56,25.53
+2483.0,4,5,2,620.75,Hebbal,Super built-up Area,Ready To Move,230.0,190.78,39.22,17.05
+1240.0,2,2,1,620.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,53.27,51.08,2.19,4.12
+1921.0,3,4,3,640.3333333333334,Ambedkar Nagar,Super built-up Area,Ready To Move,129.0,124.23,4.77,3.7
+3606.0,4,4,2,901.5,Whitefield,Super built-up Area,Ready To Move,312.0,282.14,29.86,9.57
+1150.0,2,2,2,575.0,Other,Built-up Area,Ready To Move,125.0,86.04,38.96,31.16
+1100.0,2,2,2,550.0,HSR Layout,Super built-up Area,Ready To Move,44.0,48.06,-4.06,9.23
+670.0,1,1,1,670.0,Yeshwanthpur,Super built-up Area,Ready To Move,36.85,39.4,-2.55,6.92
+2000.0,6,6,0,333.3333333333333,KR Puram,Built-up Area,Ready To Move,85.0,81.72,3.28,3.86
+1202.0,2,2,1,601.0,Haralur Road,Built-up Area,Ready To Move,53.0,51.48,1.52,2.86
+900.0,2,2,1,450.0,1st Phase JP Nagar,Super built-up Area,Ready To Move,75.0,76.81,-1.81,2.41
+1050.0,2,2,1,525.0,Other,Super built-up Area,Ready To Move,67.0,83.08,-16.08,23.99
+814.0,2,2,1,407.0,Other,Built-up Area,Ready To Move,55.0,61.16,-6.16,11.2
+1250.0,2,2,2,625.0,Whitefield,Super built-up Area,Ready To Move,85.0,70.91,14.09,16.58
+1315.0,2,2,2,657.5,Dodda Nekkundi,Super built-up Area,Ready To Move,50.0,65.62,-15.62,31.24
+1125.0,2,2,1,562.5,Uttarahalli,Super built-up Area,Ready To Move,47.0,45.4,1.6,3.39
+1800.0,3,3,3,600.0,Electronic City Phase II,Super built-up Area,Ready To Move,92.0,94.38,-2.38,2.59
+2400.0,3,3,2,800.0,Other,Built-up Area,Ready To Move,170.0,193.4,-23.4,13.77
+900.0,2,2,1,450.0,Kalena Agrahara,Super built-up Area,Ready To Move,40.0,38.24,1.76,4.4
+925.0,2,2,2,462.5,Other,Super built-up Area,Ready To Move,70.0,72.48,-2.48,3.55
+865.0,2,2,0,432.5,Electronics City Phase 1,Built-up Area,Ready To Move,40.0,35.58,4.42,11.06
+1777.26,3,3,2,592.42,Ardendale,Super built-up Area,Ready To Move,105.0,101.41,3.59,3.42
+1650.0,5,6,2,330.0,Other,Plot Area,Ready To Move,200.0,124.09,75.91,37.96
+1132.0,2,2,0,566.0,Hoodi,Super built-up Area,Under Construction,67.9,63.43,4.47,6.58
+1128.0,2,2,1,564.0,Sarjapur,Super built-up Area,Ready To Move,60.0,41.55,18.45,30.75
+1285.0,2,2,2,642.5,CV Raman Nagar,Super built-up Area,Ready To Move,65.0,72.67,-7.67,11.8
+600.0,1,1,1,600.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,22.0,1.0,21.0,95.45
+1240.0,2,2,1,620.0,TC Palaya,Plot Area,Ready To Move,60.0,80.78,-20.78,34.64
+1000.0,2,2,2,500.0,Other,Built-up Area,Ready To Move,60.0,74.5,-14.5,24.17
+918.0,2,2,2,459.0,Jigani,Super built-up Area,Ready To Move,52.0,46.26,5.74,11.03
+1715.0,3,3,3,571.6666666666666,Green Glen Layout,Super built-up Area,Ready To Move,112.0,111.55,0.45,0.4
+1200.0,4,3,1,300.0,Mahalakshmi Layout,Plot Area,Ready To Move,160.0,94.1,65.9,41.19
+1100.0,2,2,2,550.0,Koramangala,Super built-up Area,Ready To Move,85.0,140.99,-55.99,65.87
+856.0,2,2,1,428.0,Other,Built-up Area,Under Construction,48.0,65.7,-17.7,36.89
+2500.0,3,2,1,833.3333333333334,Other,Plot Area,Ready To Move,300.0,220.01,79.99,26.66
+1028.0,2,2,1,514.0,Electronics City Phase 1,Built-up Area,Ready To Move,51.0,47.15,3.85,7.56
+1445.0,3,2,1,481.6666666666667,Hennur Road,Built-up Area,Under Construction,105.0,81.13,23.87,22.74
+1260.0,3,2,1,420.0,Subramanyapura,Super built-up Area,Ready To Move,73.0,70.74,2.26,3.09
+900.0,2,2,1,450.0,Basaveshwara Nagar,Built-up Area,Ready To Move,60.0,72.52,-12.52,20.87
+1766.0,3,3,1,588.6666666666666,Hosur Road,Super built-up Area,Under Construction,130.0,110.91,19.09,14.69
+720.0,1,1,0,720.0,Other,Super built-up Area,Under Construction,32.39,51.79,-19.4,59.91
+1418.0,2,2,2,709.0,Sarjapur Road,Super built-up Area,Ready To Move,78.0,87.66,-9.66,12.38
+1045.0,2,2,1,522.5,Uttarahalli,Super built-up Area,Ready To Move,45.0,39.25,5.75,12.78
+1182.0,2,2,2,591.0,Hennur Road,Super built-up Area,Ready To Move,82.5,64.2,18.3,22.19
+1260.0,3,2,1,420.0,Jalahalli East,Super built-up Area,Ready To Move,60.0,73.51,-13.51,22.52
+1151.0,2,2,2,575.5,Ramagondanahalli,Super built-up Area,Under Construction,48.77,59.29,-10.52,21.58
+1420.0,2,2,2,710.0,Hoodi,Super built-up Area,Ready To Move,75.0,82.33,-7.33,9.78
+1259.0,2,2,2,629.5,Hoodi,Super built-up Area,Ready To Move,69.45,69.94,-0.49,0.71
+900.0,2,3,1,450.0,Other,Plot Area,Ready To Move,105.0,86.65,18.35,17.48
+1999.0,3,3,2,666.3333333333334,Dodda Nekkundi,Super built-up Area,Ready To Move,135.0,124.42,10.58,7.84
+700.0,2,1,1,350.0,Kanakpura Road,Super built-up Area,Under Construction,41.0,26.79,14.21,34.66
+2500.0,4,4,3,625.0,Whitefield,Super built-up Area,Ready To Move,155.0,175.35,-20.35,13.13
+980.0,2,2,2,490.0,Hormavu,Super built-up Area,Ready To Move,42.0,39.48,2.52,6.01
+1100.0,2,2,2,550.0,Ananth Nagar,Super built-up Area,Ready To Move,31.5,44.74,-13.24,42.03
+1855.0,3,3,2,618.3333333333334,OMBR Layout,Super built-up Area,Ready To Move,145.0,140.47,4.53,3.12
+1900.0,3,3,3,633.3333333333334,Other,Super built-up Area,Ready To Move,155.0,151.46,3.54,2.28
+1400.0,2,2,2,700.0,Other,Plot Area,Ready To Move,160.0,123.06,36.94,23.09
+1160.0,2,2,1,580.0,8th Phase JP Nagar,Super built-up Area,Ready To Move,95.0,47.13,47.87,50.39
+1447.0,2,2,1,723.5,Bhoganhalli,Super built-up Area,Under Construction,75.97,87.04,-11.07,14.57
+855.0,2,2,1,427.5,Doddathoguru,Super built-up Area,Ready To Move,32.0,29.59,2.41,7.53
+970.0,2,2,1,485.0,Bhoganhalli,Built-up Area,Ready To Move,52.5,45.27,7.23,13.77
+1348.0,3,2,2,449.3333333333333,Hegde Nagar,Built-up Area,Ready To Move,80.5,74.94,5.56,6.91
+1210.0,2,2,3,605.0,Malleshpalya,Super built-up Area,Ready To Move,55.0,56.96,-1.96,3.57
+1246.0,2,2,1,623.0,Vittasandra,Super built-up Area,Ready To Move,68.0,65.22,2.78,4.09
+1160.0,2,2,2,580.0,Poorna Pragna Layout,Super built-up Area,Ready To Move,46.39,60.14,-13.75,29.63
+1080.0,2,2,3,540.0,Brookefield,Super built-up Area,Ready To Move,50.0,67.25,-17.25,34.49
+1350.0,3,1,0,450.0,Other,Plot Area,Ready To Move,120.0,117.05,2.95,2.46
+1636.0,3,3,1,545.3333333333334,Hebbal,Super built-up Area,Under Construction,119.0,119.52,-0.52,0.44
+2774.0,4,4,3,693.5,Old Airport Road,Super built-up Area,Under Construction,197.0,208.1,-11.1,5.63
+1201.0,2,2,2,600.5,Bellandur,Super built-up Area,Ready To Move,59.99,64.59,-4.6,7.67
+1200.0,2,2,0,600.0,Other,Plot Area,Ready To Move,85.0,109.62,-24.62,28.97
+1021.0,2,2,2,510.5,NGR Layout,Super built-up Area,Ready To Move,46.0,47.56,-1.56,3.39
+2956.0,4,5,2,739.0,Whitefield,Super built-up Area,Under Construction,234.0,222.35,11.65,4.98
+1215.0,2,2,0,607.5,Sarjapur,Built-up Area,Ready To Move,40.0,45.47,-5.47,13.67
+660.0,1,1,1,660.0,Binny Pete,Super built-up Area,Under Construction,54.0,58.97,-4.97,9.2
+1200.0,2,2,1,600.0,Horamavu Agara,Super built-up Area,Ready To Move,45.0,59.23,-14.23,31.62
+1700.0,3,3,2,566.6666666666666,Banashankari,Super built-up Area,Ready To Move,125.0,105.45,19.55,15.64
+1665.0,3,3,2,555.0,Sector 2 HSR Layout,Super built-up Area,Ready To Move,110.0,115.43,-5.43,4.94
+1070.0,2,2,1,535.0,Electronic City,Super built-up Area,Ready To Move,56.1,55.1,1.0,1.78
+1693.0,3,3,3,564.3333333333334,Yeshwanthpur,Super built-up Area,Under Construction,108.0,126.12,-18.12,16.78
+485.0,1,1,1,485.0,Other,Super built-up Area,Ready To Move,15.0,40.23,-25.23,168.17
+980.0,2,2,1,490.0,Horamavu Agara,Built-up Area,Ready To Move,38.19,38.55,-0.36,0.94
+1917.0,4,4,2,479.25,Thanisandra,Built-up Area,Under Construction,130.0,121.75,8.25,6.34
+975.0,2,2,1,487.5,Thubarahalli,Built-up Area,Ready To Move,55.0,43.67,11.33,20.59
+981.0,2,2,2,490.5,Bellandur,Super built-up Area,Ready To Move,37.28,47.66,-10.38,27.85
+2225.0,3,3,3,741.6666666666666,Whitefield,Super built-up Area,Ready To Move,115.0,153.94,-38.94,33.86
+1186.0,2,2,2,593.0,Kothanur,Super built-up Area,Ready To Move,58.0,49.27,8.73,15.05
+982.0,2,2,1,491.0,Horamavu Agara,Built-up Area,Ready To Move,47.65,38.7,8.95,18.78
+1300.0,2,2,2,650.0,Jakkur,Built-up Area,Ready To Move,80.0,72.62,7.38,9.22
+1335.0,3,3,2,445.0,Kudlu Gate,Built-up Area,Ready To Move,89.0,61.0,28.0,31.46
+1100.0,3,3,2,366.6666666666667,Kanakpura Road,Super built-up Area,Under Construction,58.0,52.62,5.38,9.27
+1139.7,2,2,1,569.85,Singasandra,Super built-up Area,Ready To Move,45.0,46.12,-1.12,2.5
+560.0,1,1,1,560.0,Other,Built-up Area,Ready To Move,21.0,39.44,-18.44,87.8
+1078.0,2,2,3,539.0,OMBR Layout,Built-up Area,Ready To Move,65.0,71.59,-6.59,10.14
+1258.0,2,2,1,629.0,Electronic City,Super built-up Area,Ready To Move,85.5,69.57,15.93,18.63
+1100.0,2,2,1,550.0,Vidyaranyapura,Super built-up Area,Ready To Move,54.0,52.21,1.79,3.32
+3317.5,4,5,0,829.375,Other,Super built-up Area,Ready To Move,268.5,284.16,-15.66,5.83
+1900.0,3,3,3,633.3333333333334,Marathahalli,Super built-up Area,Ready To Move,123.0,123.36,-0.36,0.29
+1125.0,2,2,2,562.5,Jakkur,Super built-up Area,Ready To Move,65.0,62.91,2.09,3.22
+1061.0,2,2,1,530.5,Babusapalaya,Super built-up Area,Ready To Move,33.84,38.95,-5.11,15.11
+900.0,2,2,1,450.0,Other,Super built-up Area,Ready To Move,70.0,71.53,-1.53,2.19
+5611.5,4,4,0,1402.875,Hebbal,Super built-up Area,Under Construction,477.0,492.27,-15.27,3.2
+450.0,1,1,1,450.0,Yelahanka New Town,Super built-up Area,Ready To Move,15.0,13.43,1.57,10.45
+1100.0,2,2,2,550.0,Chikkalasandra,Super built-up Area,Ready To Move,50.0,53.26,-3.26,6.52
+1890.0,3,4,3,630.0,Kadugodi,Super built-up Area,Under Construction,127.0,119.47,7.53,5.93
+630.0,1,1,1,630.0,Electronic City Phase II,Super built-up Area,Under Construction,28.35,1.0,27.35,96.47
+1507.0,3,2,3,502.3333333333333,Kanakpura Road,Super built-up Area,Ready To Move,95.0,85.65,9.35,9.84
+620.0,1,1,1,620.0,Malleshwaram,Super built-up Area,Ready To Move,86.8,148.58,-61.78,71.18
+775.0,1,1,0,775.0,Jalahalli East,Super built-up Area,Ready To Move,34.1,31.09,3.01,8.84
+1225.0,2,2,2,612.5,Kaggadasapura,Built-up Area,Ready To Move,48.0,50.19,-2.19,4.56
+950.0,2,2,3,475.0,Other,Built-up Area,Ready To Move,57.0,69.68,-12.68,22.24
+1170.0,2,2,2,585.0,Devarachikkanahalli,Super built-up Area,Ready To Move,40.0,54.91,-14.91,37.28
+2050.0,3,3,2,683.3333333333334,Other,Carpet Area,Ready To Move,135.0,165.67,-30.67,22.72
+1055.0,2,2,3,527.5,Old Airport Road,Built-up Area,Ready To Move,75.0,56.4,18.6,24.8
+6200.0,5,5,2,1240.0,Other,Super built-up Area,Ready To Move,720.0,561.33,158.67,22.04
+450.0,1,1,2,450.0,Other,Built-up Area,Ready To Move,60.0,34.12,25.88,43.14
+1750.0,3,3,1,583.3333333333334,Other,Built-up Area,Ready To Move,180.0,136.24,43.76,24.31
+2038.5,3,3,0,679.5,Talaghattapura,Super built-up Area,Under Construction,122.0,138.0,-16.0,13.11
+920.0,2,2,1,460.0,Whitefield,Super built-up Area,Ready To Move,63.0,46.49,16.51,26.21
+1200.0,3,3,2,400.0,Hebbal Kempapura,Plot Area,Ready To Move,125.0,124.61,0.39,0.31
+1242.0,2,2,1,621.0,Sarjapur Road,Super built-up Area,Ready To Move,78.0,75.09,2.91,3.73
+1400.0,2,2,3,700.0,BTM 2nd Stage,Super built-up Area,Ready To Move,90.0,132.39,-42.39,47.1
+1181.0,2,2,1,590.5,Banashankari,Super built-up Area,Ready To Move,75.0,64.06,10.94,14.59
+1145.0,2,2,2,572.5,Kothanur,Super built-up Area,Ready To Move,56.0,46.11,9.89,17.66
+1492.0,3,3,1,497.3333333333333,Thanisandra,Built-up Area,Ready To Move,88.0,90.23,-2.23,2.54
+1315.0,3,2,1,438.3333333333333,JP Nagar,Built-up Area,Ready To Move,85.4,75.29,10.11,11.84
+1049.0,2,2,1,524.5,Bellandur,Super built-up Area,Ready To Move,51.0,53.87,-2.87,5.63
+1118.0,2,2,1,559.0,Whitefield,Super built-up Area,Under Construction,75.0,63.04,11.96,15.95
+656.0,2,2,1,328.0,Attibele,Super built-up Area,Ready To Move,25.0,17.94,7.06,28.24
+1295.0,3,2,1,431.6666666666667,Garudachar Palya,Super built-up Area,Ready To Move,59.5,62.87,-3.37,5.67
+1125.0,2,2,2,562.5,Billekahalli,Super built-up Area,Ready To Move,62.0,64.5,-2.5,4.04
+1862.0,3,3,2,620.6666666666666,Ambedkar Nagar,Super built-up Area,Ready To Move,119.0,118.84,0.16,0.14
+2679.0,4,5,2,669.75,Other,Plot Area,Ready To Move,280.0,235.15,44.85,16.02
+1996.0,3,4,1,665.3333333333334,Thanisandra,Super built-up Area,Under Construction,123.0,141.46,-18.46,15.01
+1284.0,2,2,2,642.0,Uttarahalli,Super built-up Area,Ready To Move,53.36,56.67,-3.31,6.2
+1115.0,2,2,1,557.5,Choodasandra,Super built-up Area,Ready To Move,50.0,55.99,-5.99,11.98
+2051.0,3,3,2,683.6666666666666,Padmanabhanagar,Super built-up Area,Under Construction,170.0,145.69,24.31,14.3
+1206.0,2,2,1,603.0,Brookefield,Super built-up Area,Ready To Move,90.0,78.89,11.11,12.34
+1120.0,2,2,2,560.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,37.97,40.87,-2.9,7.63
+650.0,1,1,0,650.0,Yeshwanthpur,Built-up Area,Ready To Move,40.0,35.83,4.17,10.42
+2400.0,3,3,2,800.0,Hennur,Super built-up Area,Ready To Move,135.0,155.52,-20.52,15.2
+2400.0,5,5,2,480.0,Hebbal Kempapura,Plot Area,Ready To Move,200.0,218.31,-18.31,9.16
+1020.0,2,2,1,510.0,Bommasandra Industrial Area,Built-up Area,Under Construction,29.45,28.53,0.92,3.11
+1424.0,2,2,2,712.0,Ambedkar Nagar,Super built-up Area,Ready To Move,90.0,80.68,9.32,10.35
+1304.0,2,2,3,652.0,Hosakerehalli,Super built-up Area,Under Construction,100.0,129.42,-29.42,29.42
+1357.0,2,2,1,678.5,Rajaji Nagar,Super built-up Area,Under Construction,130.0,247.54,-117.54,90.42
+1100.0,3,3,2,366.6666666666667,Kanakpura Road,Super built-up Area,Under Construction,58.0,52.62,5.38,9.27
+1205.0,2,2,1,602.5,Balagere,Super built-up Area,Ready To Move,79.0,81.55,-2.55,3.23
+1303.0,2,2,2,651.5,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,55.78,54.95,0.83,1.49
+1260.0,2,2,3,630.0,Indira Nagar,Super built-up Area,Ready To Move,120.0,192.83,-72.83,60.69
+1050.0,2,2,0,525.0,Other,Plot Area,Ready To Move,110.0,98.08,11.92,10.84
+2500.0,3,4,0,833.3333333333334,Banjara Layout,Plot Area,Ready To Move,140.0,199.9,-59.9,42.79
+1176.0,2,2,0,588.0,Padmanabhanagar,Built-up Area,Ready To Move,62.0,68.44,-6.44,10.38
+2760.0,3,5,2,920.0,Old Madras Road,Super built-up Area,Ready To Move,157.0,190.22,-33.22,21.16
+1530.0,2,2,1,765.0,Other,Plot Area,Ready To Move,185.0,134.04,50.96,27.54
+1490.0,3,3,2,496.6666666666667,Vijayanagar,Super built-up Area,Under Construction,100.0,97.88,2.12,2.12
+1031.0,2,2,1,515.5,Electronic City Phase II,Super built-up Area,Ready To Move,55.0,33.47,21.53,39.14
+1217.0,2,2,1,608.5,Other,Super built-up Area,Under Construction,164.0,97.24,66.76,40.71
+2273.0,3,3,3,757.6666666666666,Talaghattapura,Super built-up Area,Under Construction,159.0,156.04,2.96,1.86
+492.0,1,1,1,492.0,Vijayanagar,Super built-up Area,Under Construction,40.0,22.61,17.39,43.47
+1025.0,2,2,2,512.5,Kengeri,Super built-up Area,Ready To Move,57.0,50.06,6.94,12.18
+1140.0,2,2,1,570.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,49.27,43.38,5.89,11.95
+1080.0,2,2,2,540.0,9th Phase JP Nagar,Super built-up Area,Under Construction,37.0,51.22,-14.22,38.43
+2503.0,4,6,2,625.75,Koramangala,Super built-up Area,Under Construction,325.0,261.72,63.28,19.47
+1100.0,2,2,0,550.0,Bannerghatta Road,Super built-up Area,Ready To Move,39.0,60.55,-21.55,55.26
+2180.0,3,3,2,726.6666666666666,Domlur,Super built-up Area,Ready To Move,285.0,173.53,111.47,39.11
+2665.0,3,3,1,888.3333333333334,Other,Super built-up Area,Under Construction,350.0,223.14,126.86,36.25
+1250.0,2,2,0,625.0,Bannerghatta Road,Built-up Area,Ready To Move,48.0,68.34,-20.34,42.38
+1400.0,3,2,1,466.6666666666667,7th Phase JP Nagar,Super built-up Area,Ready To Move,95.0,94.24,0.76,0.8
+1550.0,3,3,2,516.6666666666666,Bannerghatta Road,Super built-up Area,Ready To Move,82.0,93.79,-11.79,14.37
+1300.0,3,2,1,433.3333333333333,Jalahalli East,Super built-up Area,Ready To Move,63.0,77.09,-14.09,22.37
+1200.0,1,2,1,1200.0,Other,Built-up Area,Ready To Move,45.0,65.81,-20.81,46.24
+3600.0,4,4,2,900.0,Other,Plot Area,Ready To Move,300.0,322.18,-22.18,7.39
+1999.0,3,3,2,666.3333333333334,Dodda Nekkundi,Super built-up Area,Ready To Move,132.0,124.42,7.58,5.75
+1200.0,3,3,1,400.0,Whitefield,Plot Area,Under Construction,61.96,79.56,-17.6,28.41
+1230.0,2,2,3,615.0,Sarjapur Road,Super built-up Area,Ready To Move,94.5,72.22,22.28,23.58
+1276.0,2,2,2,638.0,Battarahalli,Super built-up Area,Ready To Move,45.0,53.41,-8.41,18.68
+1000.0,2,2,1,500.0,Attibele,Plot Area,Under Construction,42.0,59.75,-17.75,42.27
+1697.0,3,3,2,565.6666666666666,Thanisandra,Super built-up Area,Ready To Move,110.0,111.35,-1.35,1.22
+1027.0,2,2,2,513.5,Haralur Road,Super built-up Area,Ready To Move,44.0,40.79,3.21,7.28
+1694.0,2,2,2,847.0,Jalahalli,Super built-up Area,Ready To Move,125.0,117.12,7.88,6.3
+1030.0,2,2,2,515.0,Doddathoguru,Super built-up Area,Ready To Move,42.0,42.08,-0.08,0.2
+1200.0,4,4,1,300.0,Other,Plot Area,Under Construction,85.0,94.84,-9.84,11.58
+2901.0,3,4,2,967.0,Whitefield,Super built-up Area,Ready To Move,190.0,216.46,-26.46,13.93
+985.0,2,2,1,492.5,Subramanyapura,Super built-up Area,Ready To Move,62.5,53.73,8.77,14.03
+1070.0,2,2,1,535.0,Electronic City,Super built-up Area,Under Construction,55.0,56.41,-1.41,2.57
+500.0,1,1,1,500.0,8th Phase JP Nagar,Carpet Area,Under Construction,33.0,1.0,32.0,96.97
+2110.0,3,4,3,703.3333333333334,Kasavanhalli,Built-up Area,Ready To Move,120.0,139.59,-19.59,16.33
+2400.0,4,4,3,600.0,Whitefield,Plot Area,Ready To Move,200.0,179.81,20.19,10.09
+1325.0,2,1,1,662.5,Marathahalli,Built-up Area,Ready To Move,92.0,71.3,20.7,22.5
+2040.0,3,3,2,680.0,6th Phase JP Nagar,Super built-up Area,Ready To Move,200.0,147.22,52.78,26.39
+1061.0,2,2,1,530.5,Babusapalaya,Super built-up Area,Under Construction,38.95,40.26,-1.31,3.38
+778.0,2,2,0,389.0,Chandapura,Super built-up Area,Under Construction,25.29,20.87,4.42,17.46
+1343.0,2,2,1,671.5,Panathur,Super built-up Area,Under Construction,76.0,87.93,-11.93,15.69
+1156.0,2,2,2,578.0,Horamavu Banaswadi,Super built-up Area,Ready To Move,46.0,43.85,2.15,4.68
+710.0,1,2,2,710.0,Nagarbhavi,Built-up Area,Ready To Move,40.0,41.23,-1.23,3.07
+1052.0,3,2,1,350.6666666666667,Magadi Road,Super built-up Area,Under Construction,60.0,33.32,26.68,44.46
+1255.0,2,2,1,627.5,Pai Layout,Super built-up Area,Ready To Move,80.0,54.69,25.31,31.64
+3200.0,7,7,0,457.14285714285717,Kumaraswami Layout,Built-up Area,Ready To Move,150.0,208.78,-58.78,39.19
+1215.0,2,2,1,607.5,Marathahalli,Super built-up Area,Ready To Move,67.0,67.67,-0.67,1.0
+1356.0,3,2,3,452.0,Gunjur,Super built-up Area,Ready To Move,66.0,57.04,8.96,13.58
+1200.0,2,2,1,600.0,KR Puram,Super built-up Area,Ready To Move,42.0,48.17,-6.17,14.7
+1350.0,2,2,2,675.0,Other,Super built-up Area,Ready To Move,89.5,105.19,-15.69,17.53
+1660.0,3,3,1,553.3333333333334,Whitefield,Super built-up Area,Ready To Move,110.0,105.36,4.64,4.22
+2800.0,7,6,1,400.0,KR Puram,Built-up Area,Ready To Move,110.0,147.4,-37.4,34.0
+1419.0,2,2,2,709.5,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,48.0,63.88,-15.88,33.08
+1650.0,3,3,2,550.0,Chamrajpet,Super built-up Area,Ready To Move,115.0,150.51,-35.51,30.88
+1050.0,2,2,1,525.0,Vidyaranyapura,Built-up Area,Ready To Move,50.0,44.61,5.39,10.78
+1689.28,3,3,2,563.0933333333334,Uttarahalli,Super built-up Area,Ready To Move,91.2,90.15,1.05,1.15
+1220.0,2,2,2,610.0,Bellandur,Super built-up Area,Ready To Move,60.0,66.06,-6.06,10.09
+1710.0,3,4,2,570.0,Mysore Road,Super built-up Area,Under Construction,91.31,110.16,-18.85,20.64
+1100.0,2,2,1,550.0,Old Madras Road,Super built-up Area,Ready To Move,70.0,45.62,24.38,34.83
+1150.0,2,2,1,575.0,Horamavu Agara,Super built-up Area,Ready To Move,42.0,55.38,-13.38,31.86
+1110.0,2,2,2,555.0,Gottigere,Super built-up Area,Ready To Move,36.25,41.13,-4.88,13.46
+700.0,1,1,1,700.0,KR Puram,Built-up Area,Ready To Move,21.5,1.0,20.5,95.35
+1246.0,2,2,1,623.0,Vittasandra,Super built-up Area,Ready To Move,65.4,65.22,0.18,0.28
+1235.0,2,2,2,617.5,R.T. Nagar,Super built-up Area,Ready To Move,65.0,90.52,-25.52,39.27
+3122.0,4,6,2,780.5,Thigalarapalya,Super built-up Area,Ready To Move,235.0,249.46,-14.46,6.15
+1279.0,2,2,1,639.5,Jakkur,Super built-up Area,Ready To Move,77.0,75.73,1.27,1.64
+1650.0,3,3,2,550.0,Banashankari,Super built-up Area,Under Construction,101.0,102.29,-1.29,1.27
+1246.0,2,2,1,623.0,Vittasandra,Super built-up Area,Ready To Move,65.0,65.22,-0.22,0.33
+1115.0,2,2,2,557.5,Kasavanhalli,Super built-up Area,Ready To Move,50.0,59.12,-9.12,18.24
+965.0,2,2,1,482.5,Thanisandra,Super built-up Area,Ready To Move,56.0,53.6,2.4,4.29
+850.0,2,1,1,425.0,Attibele,Super built-up Area,Ready To Move,25.0,31.78,-6.78,27.13
+1600.0,2,2,0,800.0,Other,Plot Area,Ready To Move,115.0,140.4,-25.4,22.09
+2000.0,5,4,2,400.0,Other,Plot Area,Ready To Move,180.0,156.71,23.29,12.94
+1200.0,4,4,2,300.0,Other,Plot Area,Ready To Move,135.0,92.56,42.44,31.44
+925.0,2,2,1,462.5,Other,Super built-up Area,Ready To Move,68.0,73.46,-5.46,8.02
+410.0,1,1,1,410.0,Chandapura,Super built-up Area,Ready To Move,10.0,1.0,9.0,90.0
+3122.0,4,5,2,780.5,Thigalarapalya,Super built-up Area,Ready To Move,225.0,248.37,-23.37,10.39
+2439.0,4,5,2,609.75,Bhoganhalli,Built-up Area,Ready To Move,170.0,166.51,3.49,2.05
+995.0,2,2,0,497.5,Electronics City Phase 1,Built-up Area,Ready To Move,46.0,45.58,0.42,0.91
+1434.0,3,3,3,478.0,Akshaya Nagar,Built-up Area,Ready To Move,84.0,67.56,16.44,19.58
+1245.0,2,2,2,622.5,Babusapalaya,Super built-up Area,Ready To Move,58.0,52.14,5.86,10.1
+890.0,2,2,3,445.0,Vishwapriya Layout,Super built-up Area,Ready To Move,37.0,40.34,-3.34,9.03
+1033.0,2,2,2,516.5,Sarjapura - Attibele Road,Super built-up Area,Under Construction,28.41,25.5,2.91,10.25
+1280.0,2,2,2,640.0,Other,Super built-up Area,Ready To Move,90.0,99.8,-9.8,10.89
+2240.0,4,4,2,560.0,Lingadheeranahalli,Super built-up Area,Ready To Move,160.0,154.3,5.7,3.56
+2880.0,3,3,2,960.0,Cunningham Road,Super built-up Area,Ready To Move,560.0,680.27,-120.27,21.48
+1203.0,2,2,2,601.5,HSR Layout,Built-up Area,Ready To Move,72.0,52.23,19.77,27.45
+1200.0,3,3,1,400.0,Channasandra,Plot Area,Under Construction,67.77,62.13,5.64,8.33
+1230.0,2,2,3,615.0,Brookefield,Built-up Area,Ready To Move,55.0,75.04,-20.04,36.43
+1564.0,3,3,2,521.3333333333334,Thanisandra,Super built-up Area,Ready To Move,100.0,99.45,0.55,0.55
+1200.0,2,2,1,600.0,Horamavu Banaswadi,Super built-up Area,Ready To Move,45.0,48.21,-3.21,7.13
+1418.0,2,2,2,709.0,Thigalarapalya,Super built-up Area,Ready To Move,103.0,95.28,7.72,7.49
+1500.0,3,3,2,500.0,Sarjapur Road,Plot Area,Ready To Move,88.0,107.93,-19.93,22.65
+1652.0,3,3,3,550.6666666666666,Electronic City,Super built-up Area,Ready To Move,110.0,99.77,10.23,9.3
+2160.0,6,5,1,360.0,Other,Plot Area,Ready To Move,250.0,160.19,89.81,35.92
+5000.0,4,5,2,1250.0,Other,Built-up Area,Ready To Move,600.0,439.43,160.57,26.76
+965.0,2,2,2,482.5,Hormavu,Super built-up Area,Ready To Move,37.15,38.32,-1.17,3.15
+1125.0,2,2,2,562.5,Brookefield,Super built-up Area,Ready To Move,70.0,71.68,-1.68,2.4
+1300.0,3,2,2,433.3333333333333,KR Puram,Super built-up Area,Ready To Move,57.0,51.24,5.76,10.1
+3811.0,4,3,2,952.75,Other,Plot Area,Ready To Move,475.0,341.28,133.72,28.15
+1008.0,2,2,2,504.0,Banaswadi,Super built-up Area,Ready To Move,52.0,51.6,0.4,0.77
+1691.0,3,3,3,563.6666666666666,Sarjapur Road,Super built-up Area,Ready To Move,120.0,110.01,9.99,8.33
+1295.0,2,2,2,647.5,Ramagondanahalli,Super built-up Area,Ready To Move,95.0,69.06,25.94,27.3
+2257.0,3,3,2,752.3333333333334,Ramagondanahalli,Super built-up Area,Ready To Move,159.0,152.47,6.53,4.1
+1092.0,2,2,2,546.0,Kudlu,Super built-up Area,Ready To Move,44.0,50.67,-6.67,15.15
+1601.0,3,3,2,533.6666666666666,Mahadevpura,Super built-up Area,Ready To Move,95.0,88.49,6.51,6.86
+1180.0,2,2,3,590.0,Basavangudi,Super built-up Area,Under Construction,124.0,116.71,7.29,5.88
+2367.0,3,3,2,789.0,Rajaji Nagar,Super built-up Area,Ready To Move,320.0,333.73,-13.73,4.29
+1061.0,2,2,1,530.5,Babusapalaya,Super built-up Area,Ready To Move,34.0,38.95,-4.95,14.57
+1444.0,2,2,1,722.0,Bhoganhalli,Super built-up Area,Under Construction,75.97,86.81,-10.84,14.26
+985.0,2,2,1,492.5,Abbigere,Super built-up Area,Ready To Move,40.39,37.05,3.34,8.27
+1355.0,3,2,3,451.6666666666667,Yelahanka,Super built-up Area,Ready To Move,75.0,69.62,5.38,7.18
+1225.0,2,2,0,612.5,Akshaya Nagar,Super built-up Area,Ready To Move,68.0,59.04,8.96,13.18
+1166.0,2,2,2,583.0,Kodigehaali,Built-up Area,Ready To Move,55.0,59.09,-4.09,7.44
+1700.0,3,2,2,566.6666666666666,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,86.0,86.84,-0.84,0.98
+660.0,1,1,1,660.0,Other,Super built-up Area,Under Construction,35.0,48.45,-13.45,38.43
+600.0,2,3,2,300.0,Ramamurthy Nagar,Plot Area,Ready To Move,45.0,23.35,21.65,48.11
+1270.0,2,2,1,635.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,83.0,86.64,-3.64,4.38
+1155.0,2,2,1,577.5,Mysore Road,Super built-up Area,Ready To Move,51.0,63.47,-12.47,24.46
+1050.0,2,2,2,525.0,Rachenahalli,Super built-up Area,Ready To Move,52.5,49.45,3.05,5.82
+2026.0,3,3,2,675.3333333333334,Hegde Nagar,Super built-up Area,Ready To Move,132.0,140.41,-8.41,6.37
+1120.0,2,2,2,560.0,Kengeri Satellite Town,Super built-up Area,Ready To Move,49.0,54.36,-5.36,10.93
+1730.0,3,3,1,576.6666666666666,Haralur Road,Super built-up Area,Ready To Move,95.0,98.67,-3.67,3.86
+1600.0,3,3,2,533.3333333333334,Electronic City,Built-up Area,Under Construction,104.0,93.65,10.35,9.95
+2882.0,4,5,1,720.5,Whitefield,Super built-up Area,Under Construction,204.0,216.24,-12.24,6.0
+1762.0,3,3,3,587.3333333333334,Kadugodi,Super built-up Area,Under Construction,112.0,106.93,5.07,4.52
+924.0,2,2,1,462.0,Amruthahalli,Built-up Area,Ready To Move,45.0,39.69,5.31,11.8
+1153.0,2,2,2,576.5,Budigere,Super built-up Area,Ready To Move,60.0,56.91,3.09,5.15
+1713.0,3,3,2,571.0,Yeshwanthpur,Super built-up Area,Under Construction,110.0,128.89,-18.89,17.17
+1177.5,2,2,0,588.75,Banashankari Stage VI,Super built-up Area,Under Construction,59.935,24.17,35.76,59.66
+702.0,1,1,0,702.0,Sarjapur Road,Super built-up Area,Ready To Move,35.8,27.01,8.79,24.55
+1223.0,2,2,1,611.5,Hosur Road,Super built-up Area,Under Construction,93.0,65.87,27.13,29.17
+1500.0,3,3,2,500.0,Lakshminarayana Pura,Super built-up Area,Ready To Move,104.0,101.95,2.05,1.98
+2560.0,3,3,2,853.3333333333334,Frazer Town,Super built-up Area,Ready To Move,265.0,239.06,25.94,9.79
+1200.0,3,3,2,400.0,Other,Plot Area,Ready To Move,120.0,103.86,16.14,13.45
+1200.0,2,3,0,600.0,Other,Built-up Area,Ready To Move,85.0,92.93,-7.93,9.33
+1200.0,2,2,0,600.0,TC Palaya,Built-up Area,Ready To Move,65.0,60.9,4.1,6.31
+1065.0,2,2,2,532.5,Malleshpalya,Super built-up Area,Ready To Move,50.0,46.78,3.22,6.44
+1640.0,3,3,2,546.6666666666666,Rajaji Nagar,Super built-up Area,Ready To Move,241.0,268.72,-27.72,11.5
+1090.0,2,2,1,545.0,Bommasandra Industrial Area,Built-up Area,Under Construction,31.48,33.92,-2.44,7.75
+1342.0,2,2,1,671.0,Electronic City,Super built-up Area,Under Construction,72.0,77.34,-5.34,7.42
+1420.0,2,2,0,710.0,Frazer Town,Built-up Area,Ready To Move,120.0,136.37,-16.37,13.64
+1350.0,3,3,0,450.0,Electronics City Phase 1,Built-up Area,Ready To Move,71.0,70.96,0.04,0.06
+714.0,1,1,1,714.0,KR Puram,Built-up Area,Ready To Move,28.0,1.0,27.0,96.43
+1877.0,3,4,2,625.6666666666666,Sarjapur Road,Super built-up Area,Ready To Move,150.0,128.7,21.3,14.2
+850.0,2,2,2,425.0,Sarjapur,Super built-up Area,Under Construction,32.0,20.5,11.5,35.95
+1420.0,3,2,1,473.3333333333333,7th Phase JP Nagar,Built-up Area,Ready To Move,100.0,92.28,7.72,7.72
+2247.0,3,3,2,749.0,Whitefield,Super built-up Area,Ready To Move,145.0,156.89,-11.89,8.2
+994.0,2,2,1,497.0,Horamavu Agara,Super built-up Area,Under Construction,42.28,44.69,-2.41,5.69
+1216.0,2,2,1,608.0,Whitefield,Super built-up Area,Under Construction,79.0,70.58,8.42,10.66
+2830.0,4,5,2,707.5,Whitefield,Super built-up Area,Under Construction,160.0,210.3,-50.3,31.43
+1450.0,3,3,3,483.3333333333333,Kalena Agrahara,Super built-up Area,Ready To Move,100.0,77.92,22.08,22.08
+1009.0,2,2,2,504.5,HSR Layout,Super built-up Area,Ready To Move,56.0,41.06,14.94,26.68
+1150.0,2,2,2,575.0,Kenchenahalli,Super built-up Area,Ready To Move,57.0,66.72,-9.72,17.06
+1198.0,2,2,1,599.0,Panathur,Super built-up Area,Ready To Move,82.0,75.46,6.54,7.98
+1310.0,2,2,3,655.0,Hormavu,Super built-up Area,Ready To Move,60.0,63.9,-3.9,6.49
+2483.0,4,5,2,620.75,Hebbal,Super built-up Area,Ready To Move,212.0,190.78,21.22,10.01
+3500.0,4,3,3,875.0,Other,Super built-up Area,Ready To Move,450.0,296.52,153.48,34.11
+3200.0,4,4,2,800.0,Old Airport Road,Built-up Area,Ready To Move,280.0,244.77,35.23,12.58
+2031.0,2,2,2,1015.5,Other,Super built-up Area,Ready To Move,200.0,157.59,42.41,21.2
+1650.0,3,3,2,550.0,Somasundara Palya,Super built-up Area,Ready To Move,95.0,99.94,-4.94,5.2
+1300.0,3,2,3,433.3333333333333,Kanakpura Road,Super built-up Area,Under Construction,69.0,68.45,0.55,0.8
+1330.0,3,3,3,443.3333333333333,Yelachenahalli,Super built-up Area,Ready To Move,73.5,72.19,1.31,1.78
+1197.0,2,2,1,598.5,Choodasandra,Super built-up Area,Under Construction,63.0,63.61,-0.61,0.97
+1016.0,2,2,2,508.0,Hosa Road,Super built-up Area,Ready To Move,40.0,52.04,-12.04,30.09
+2200.0,3,3,1,733.3333333333334,Kanakapura,Built-up Area,Under Construction,121.0,145.27,-24.27,20.06
+1125.0,2,2,1,562.5,Uttarahalli,Super built-up Area,Ready To Move,47.0,45.4,1.6,3.39
+1950.2,3,3,2,650.0666666666667,Other,Super built-up Area,Under Construction,193.0,158.24,34.76,18.01
+1650.0,3,3,3,550.0,Cox Town,Super built-up Area,Ready To Move,100.0,124.18,-24.18,24.18
+1100.0,3,3,1,366.6666666666667,Kanakpura Road,Super built-up Area,Under Construction,58.0,53.6,4.4,7.59
+995.0,2,2,1,497.5,Electronics City Phase 1,Super built-up Area,Ready To Move,49.8,48.36,1.44,2.9
+1350.0,3,3,2,450.0,Electronic City,Super built-up Area,Ready To Move,58.0,73.73,-15.73,27.13
+2273.0,3,4,2,757.6666666666666,Prithvi Layout,Built-up Area,Ready To Move,192.0,162.29,29.71,15.48
+1740.0,3,3,2,580.0,Other,Super built-up Area,Ready To Move,199.0,138.13,60.87,30.59
+1200.0,2,2,2,600.0,R.T. Nagar,Built-up Area,Ready To Move,60.0,84.08,-24.08,40.13
+1945.0,3,3,3,648.3333333333334,Karuna Nagar,Super built-up Area,Ready To Move,115.0,144.94,-29.94,26.03
+1700.0,3,3,2,566.6666666666666,Whitefield,Super built-up Area,Ready To Move,95.0,107.97,-12.97,13.65
+1200.0,3,2,0,400.0,Anandapura,Plot Area,Ready To Move,66.0,60.77,5.23,7.92
+1200.0,4,4,0,300.0,Vidyaranyapura,Plot Area,Ready To Move,90.0,59.79,30.21,33.56
+1200.0,2,4,1,600.0,Other,Plot Area,Ready To Move,138.0,110.82,27.18,19.69
+1100.0,2,2,2,550.0,Chikkalasandra,Built-up Area,Ready To Move,50.0,49.51,0.49,0.98
+2805.0,4,5,3,701.25,Haralur Road,Super built-up Area,Under Construction,160.0,193.98,-33.98,21.24
+1314.0,2,2,3,657.0,Kadugodi,Super built-up Area,Under Construction,68.2,69.26,-1.06,1.55
+1934.0,3,3,2,644.6666666666666,Kogilu,Super built-up Area,Under Construction,150.0,125.7,24.3,16.2
+1336.0,2,2,1,668.0,Kudlu Gate,Built-up Area,Under Construction,86.0,65.49,20.51,23.85
+1340.0,2,2,2,670.0,Electronics City Phase 1,Built-up Area,Under Construction,75.0,71.49,3.51,4.68
+1145.0,2,2,1,572.5,Dodda Nekkundi,Built-up Area,Ready To Move,46.5,49.76,-3.26,7.01
+1200.0,2,2,2,600.0,Kaval Byrasandra,Super built-up Area,Ready To Move,52.0,64.39,-12.39,23.83
+3628.0,4,4,1,907.0,KR Puram,Super built-up Area,Ready To Move,246.0,265.36,-19.36,7.87
+1270.0,3,2,1,423.3333333333333,Bannerghatta Road,Built-up Area,Ready To Move,73.0,64.88,8.12,11.12
+1596.0,3,3,0,532.0,Other,Built-up Area,Ready To Move,95.0,123.44,-28.44,29.94
+1135.0,2,2,2,567.5,Dodda Nekkundi,Super built-up Area,Ready To Move,58.0,51.77,6.23,10.75
+1500.0,3,2,2,500.0,Sahakara Nagar,Super built-up Area,Ready To Move,95.0,95.2,-0.2,0.21
+1250.0,2,2,1,625.0,Kogilu,Super built-up Area,Ready To Move,55.55,67.38,-11.83,21.29
+1801.0,3,3,2,600.3333333333334,Other,Super built-up Area,Ready To Move,139.0,143.58,-4.58,3.3
+706.0,1,1,1,706.0,Hoodi,Super built-up Area,Under Construction,48.24,22.03,26.21,54.34
+1804.0,3,3,2,601.3333333333334,Other,Super built-up Area,Ready To Move,150.0,143.85,6.15,4.1
+1060.0,2,2,1,530.0,Marathahalli,Super built-up Area,Ready To Move,48.0,55.75,-7.75,16.14
+1342.0,2,2,1,671.0,Electronic City,Super built-up Area,Under Construction,73.3,77.34,-4.04,5.52
+1200.0,2,2,2,600.0,Begur Road,Super built-up Area,Ready To Move,44.4,41.82,2.58,5.82
+1936.0,3,4,2,645.3333333333334,Ambedkar Nagar,Super built-up Area,Ready To Move,126.0,126.54,-0.54,0.43
+1100.0,2,2,1,550.0,Hennur,Super built-up Area,Ready To Move,44.55,45.29,-0.74,1.67
+1050.0,2,2,2,525.0,Rachenahalli,Super built-up Area,Ready To Move,52.08,49.45,2.63,5.06
+1650.0,3,3,3,550.0,Indira Nagar,Built-up Area,Ready To Move,220.0,220.89,-0.89,0.41
+1749.0,3,3,2,583.0,Harlur,Super built-up Area,Ready To Move,112.0,121.24,-9.24,8.25
+861.0,2,2,1,430.5,Gollarapalya Hosahalli,Built-up Area,Ready To Move,34.5,25.65,8.85,25.64
+1400.0,2,2,1,700.0,Malleshwaram,Super built-up Area,Ready To Move,190.0,213.03,-23.03,12.12
+2079.0,3,3,3,693.0,Frazer Town,Built-up Area,Under Construction,220.0,192.63,27.37,12.44
+1050.0,2,2,2,525.0,9th Phase JP Nagar,Super built-up Area,Under Construction,35.0,48.91,-13.91,39.74
+1080.0,2,2,2,540.0,Kalyan nagar,Super built-up Area,Ready To Move,73.0,58.26,14.74,20.19
+708.0,2,1,1,354.0,Dasanapura,Super built-up Area,Ready To Move,40.0,33.16,6.84,17.1
+2215.0,3,3,2,738.3333333333334,Malleshwaram,Super built-up Area,Ready To Move,330.0,283.63,46.37,14.05
+1075.0,3,2,1,358.3333333333333,Bisuvanahalli,Super built-up Area,Ready To Move,43.0,45.82,-2.82,6.55
+525.0,1,1,1,525.0,Kanakpura Road,Super built-up Area,Under Construction,30.0,13.54,16.46,54.86
+1034.0,2,2,3,517.0,Bommasandra,Super built-up Area,Ready To Move,40.0,36.71,3.29,8.22
+1870.0,3,3,3,623.3333333333334,Frazer Town,Super built-up Area,Ready To Move,180.0,176.38,3.62,2.01
+1300.0,3,3,3,433.3333333333333,Gottigere,Super built-up Area,Ready To Move,65.0,52.21,12.79,19.68
+2400.0,3,3,2,800.0,Other,Super built-up Area,Ready To Move,185.0,197.15,-12.15,6.57
+685.0,1,1,1,685.0,Sarjapur Road,Super built-up Area,Under Construction,40.0,26.68,13.32,33.31
+1200.0,2,2,0,600.0,TC Palaya,Plot Area,Ready To Move,70.0,78.68,-8.68,12.4
+670.0,1,1,1,670.0,Kanakpura Road,Super built-up Area,Under Construction,35.0,19.27,15.73,44.94
+900.0,2,2,2,450.0,Sarjapur,Super built-up Area,Under Construction,27.98,24.34,3.64,13.0
+705.0,1,1,1,705.0,Other,Super built-up Area,Ready To Move,65.0,48.92,16.08,24.74
+900.0,2,2,2,450.0,Pattandur Agrahara,Super built-up Area,Ready To Move,42.0,36.27,5.73,13.64
+995.0,2,2,1,497.5,Vasanthapura,Super built-up Area,Ready To Move,34.82,41.07,-6.25,17.94
+3500.0,4,4,2,875.0,Other,Built-up Area,Ready To Move,245.0,294.83,-49.83,20.34
+1151.0,2,2,2,575.5,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,39.02,43.25,-4.23,10.85
+1410.0,3,2,2,470.0,Akshaya Nagar,Super built-up Area,Ready To Move,80.0,69.05,10.95,13.69
+2850.0,4,4,1,712.5,1st Block Jayanagar,Super built-up Area,Under Construction,428.0,314.17,113.83,26.6
+1255.0,3,2,1,418.3333333333333,Hebbal,Super built-up Area,Under Construction,95.0,84.36,10.64,11.2
+1125.0,2,2,1,562.5,Uttarahalli,Super built-up Area,Ready To Move,48.0,45.4,2.6,5.41
+2460.0,7,7,1,351.42857142857144,Basaveshwara Nagar,Plot Area,Ready To Move,350.0,182.19,167.81,47.94
+1566.0,2,2,0,783.0,1st Phase JP Nagar,Plot Area,Ready To Move,180.0,143.06,36.94,20.52
+883.0,2,2,1,441.5,Kambipura,Built-up Area,Ready To Move,39.0,39.22,-0.22,0.58
+1000.0,2,2,1,500.0,Kumaraswami Layout,Super built-up Area,Ready To Move,58.0,50.63,7.37,12.71
+1085.0,2,2,1,542.5,Varthur,Super built-up Area,Under Construction,45.0,48.11,-3.11,6.9
+1500.0,5,5,2,300.0,1st Phase JP Nagar,Built-up Area,Ready To Move,85.0,95.58,-10.58,12.45
+1277.0,2,2,1,638.5,Bhoganhalli,Super built-up Area,Under Construction,79.89,73.96,5.93,7.43
+1132.0,2,2,2,566.0,Kaggadasapura,Super built-up Area,Ready To Move,42.0,46.79,-4.79,11.39
+2317.0,3,4,3,772.3333333333334,Yelahanka,Super built-up Area,Ready To Move,140.0,157.83,-17.83,12.73
+1033.0,2,2,2,516.5,Varthur Road,Super built-up Area,Under Construction,32.0,46.22,-14.22,44.44
+3700.0,4,4,2,925.0,Other,Plot Area,Ready To Move,400.0,331.75,68.25,17.06
+1559.0,3,3,0,519.6666666666666,KR Puram,Super built-up Area,Ready To Move,69.315,77.44,-8.13,11.72
+1852.0,3,3,2,617.3333333333334,Ambedkar Nagar,Super built-up Area,Ready To Move,125.0,117.94,7.06,5.65
+1820.0,3,3,2,606.6666666666666,Whitefield,Super built-up Area,Ready To Move,140.0,118.7,21.3,15.22
+1200.0,2,2,1,600.0,KR Puram,Super built-up Area,Ready To Move,72.0,48.17,23.83,33.09
+1150.0,3,2,2,383.3333333333333,Other,Super built-up Area,Ready To Move,77.5,84.27,-6.77,8.74
+1075.0,3,2,1,358.3333333333333,Bisuvanahalli,Super built-up Area,Ready To Move,48.0,45.82,2.18,4.54
+1128.0,2,2,1,564.0,Electronic City,Super built-up Area,Under Construction,65.7,60.88,4.82,7.34
+1210.0,2,2,1,605.0,Electronic City,Super built-up Area,Ready To Move,54.0,65.88,-11.88,21.99
+600.0,2,1,0,300.0,Banashankari,Built-up Area,Ready To Move,27.0,15.48,11.52,42.66
+567.0,1,1,1,567.0,Yelahanka,Built-up Area,Ready To Move,25.0,7.7,17.3,69.2
+1844.0,3,3,1,614.6666666666666,HSR Layout,Super built-up Area,Ready To Move,89.0,110.51,-21.51,24.17
+1386.0,2,2,2,693.0,Harlur,Super built-up Area,Under Construction,85.0,91.57,-6.57,7.73
+1065.0,2,2,1,532.5,Electronic City Phase II,Super built-up Area,Ready To Move,56.13,36.09,20.04,35.7
+3044.0,3,3,2,1014.6666666666666,Sarjapur Road,Built-up Area,Under Construction,183.0,229.54,-46.54,25.43
+1200.0,3,3,2,400.0,Sarjapur,Plot Area,Ready To Move,78.0,56.34,21.66,27.77
+2690.0,4,4,3,672.5,Old Airport Road,Super built-up Area,Under Construction,191.0,200.06,-9.06,4.74
+1500.0,3,2,3,500.0,Begur Road,Super built-up Area,Ready To Move,70.0,62.77,7.23,10.32
+1146.0,2,2,1,573.0,Nagarbhavi,Super built-up Area,Ready To Move,50.0,86.21,-36.21,72.43
+1544.0,3,3,2,514.6666666666666,Other,Super built-up Area,Ready To Move,120.0,120.6,-0.6,0.5
+1298.0,2,2,1,649.0,8th Phase JP Nagar,Built-up Area,Ready To Move,59.0,54.0,5.0,8.47
+1100.0,3,2,2,366.6666666666667,Sahakara Nagar,Super built-up Area,Ready To Move,75.0,59.43,15.57,20.77
+635.0,1,1,0,635.0,Electronics City Phase 1,Built-up Area,Ready To Move,26.0,12.89,13.11,50.42
+1470.0,3,2,2,490.0,Kaggadasapura,Built-up Area,Ready To Move,75.0,67.51,7.49,9.98
+1200.0,2,2,2,600.0,Thubarahalli,Super built-up Area,Ready To Move,79.55,63.77,15.78,19.84
+950.0,2,2,1,475.0,Subramanyapura,Super built-up Area,Ready To Move,55.0,51.04,3.96,7.2
+1843.0,3,3,1,614.3333333333334,Anjanapura,Super built-up Area,Ready To Move,87.54,102.55,-15.01,17.15
+2280.0,5,5,2,456.0,Hebbal Kempapura,Plot Area,Ready To Move,200.0,206.38,-6.38,3.19
+2200.0,2,2,0,1100.0,Shivaji Nagar,Built-up Area,Ready To Move,110.0,159.07,-49.07,44.61
+1762.0,3,3,3,587.3333333333334,Kadugodi,Super built-up Area,Under Construction,109.0,106.93,2.07,1.9
+1200.0,2,2,2,600.0,Other,Super built-up Area,Ready To Move,70.0,93.64,-23.64,33.78
+1091.0,2,2,1,545.5,Bommanahalli,Built-up Area,Ready To Move,40.0,46.84,-6.84,17.11
+2375.0,4,3,2,593.75,Other,Super built-up Area,Ready To Move,260.0,189.86,70.14,26.98
+1140.0,2,2,1,570.0,Electronic City Phase II,Super built-up Area,Under Construction,33.84,43.17,-9.33,27.58
+1140.0,2,2,2,570.0,Electronic City Phase II,Super built-up Area,Under Construction,28.5,42.2,-13.7,48.06
+1200.0,3,3,2,400.0,Other,Plot Area,Under Construction,72.0,105.17,-33.17,46.07
+1210.0,2,2,1,605.0,Panathur,Super built-up Area,Under Construction,78.0,77.69,0.31,0.4
+1139.0,2,2,2,569.5,Budigere,Super built-up Area,Ready To Move,62.0,55.83,6.17,9.94
+1626.6,3,3,1,542.1999999999999,Other,Built-up Area,Under Construction,133.0,126.52,6.48,4.87
+1041.0,2,2,1,520.5,Banashankari,Super built-up Area,Ready To Move,36.44,53.28,-16.84,46.22
+976.0,2,2,1,488.0,Kodichikkanahalli,Super built-up Area,Ready To Move,50.0,37.87,12.13,24.25
+1991.0,3,3,2,663.6666666666666,Other,Built-up Area,Ready To Move,160.0,156.82,3.18,1.99
+1820.0,3,3,2,606.6666666666666,Budigere,Built-up Area,Ready To Move,95.5,108.41,-12.91,13.52
+1200.0,2,2,2,600.0,Kalena Agrahara,Super built-up Area,Ready To Move,50.0,60.35,-10.35,20.7
+1200.0,2,2,0,600.0,Rajaji Nagar,Plot Area,Ready To Move,150.0,249.15,-99.15,66.1
+1060.0,2,2,1,530.0,Electronic City,Built-up Area,Ready To Move,51.0,50.58,0.42,0.82
+1564.0,3,3,1,521.3333333333334,Whitefield,Super built-up Area,Under Construction,103.0,98.09,4.91,4.77
+1190.0,2,2,1,595.0,Whitefield,Super built-up Area,Ready To Move,70.0,67.27,2.73,3.91
+1282.0,2,2,2,641.0,Other,Super built-up Area,Ready To Move,87.0,99.95,-12.95,14.89
+2774.0,4,4,3,693.5,Old Airport Road,Super built-up Area,Under Construction,208.0,208.1,-0.1,0.05
+1355.0,4,3,0,338.75,Bommenahalli,Plot Area,Ready To Move,135.0,105.34,29.66,21.97
+1065.0,2,2,1,532.5,Old Madras Road,Super built-up Area,Under Construction,47.86,44.23,3.63,7.57
+883.0,2,2,1,441.5,Kambipura,Super built-up Area,Ready To Move,37.0,42.98,-5.98,16.15
+1196.0,2,2,2,598.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,40.54,46.72,-6.18,15.24
+1250.0,2,2,2,625.0,Other,Super built-up Area,Ready To Move,90.0,97.49,-7.49,8.32
+3450.0,3,4,2,1150.0,Whitefield,Plot Area,Ready To Move,208.0,279.59,-71.59,34.42
+1665.0,3,3,2,555.0,Mallasandra,Super built-up Area,Ready To Move,95.0,101.59,-6.59,6.94
+1216.0,2,2,1,608.0,Thubarahalli,Built-up Area,Ready To Move,80.0,62.22,17.78,22.23
+4400.0,6,6,3,733.3333333333334,ISRO Layout,Built-up Area,Ready To Move,250.0,333.61,-83.61,33.44
+1019.0,2,2,1,509.5,NGR Layout,Super built-up Area,Ready To Move,45.9,48.38,-2.48,5.41
+4800.0,4,5,2,1200.0,Other,Plot Area,Ready To Move,350.0,438.08,-88.08,25.17
+1174.0,2,2,1,587.0,Harlur,Super built-up Area,Ready To Move,78.0,74.92,3.08,3.94
+1160.0,2,2,2,580.0,Begur Road,Super built-up Area,Ready To Move,42.0,38.74,3.26,7.76
+920.0,2,2,2,460.0,Vijayanagar,Super built-up Area,Ready To Move,60.0,52.9,7.1,11.84
+1250.0,2,2,1,625.0,Kaikondrahalli,Super built-up Area,Ready To Move,78.0,75.97,2.03,2.6
+2790.0,4,5,3,697.5,Hebbal,Super built-up Area,Under Construction,198.0,220.49,-22.49,11.36
+2035.0,3,3,2,678.3333333333334,Kasavanhalli,Super built-up Area,Under Construction,142.0,137.83,4.17,2.93
+2200.0,3,4,2,733.3333333333334,Other,Plot Area,Under Construction,160.0,195.69,-35.69,22.31
+1191.0,2,2,1,595.5,Other,Super built-up Area,Ready To Move,90.0,93.93,-3.93,4.36
+4000.0,3,3,1,1333.3333333333333,Seegehalli,Plot Area,Ready To Move,235.0,315.6,-80.6,34.3
+600.0,2,2,2,300.0,Other,Plot Area,Ready To Move,39.0,61.5,-22.5,57.7
+1243.0,2,2,2,621.5,Haralur Road,Super built-up Area,Ready To Move,46.0,57.42,-11.42,24.82
+1039.0,2,2,1,519.5,Electronic City,Super built-up Area,Ready To Move,50.0,52.72,-2.72,5.43
+1290.0,2,2,2,645.0,Other,Super built-up Area,Ready To Move,71.95,100.57,-28.62,39.78
+800.0,2,2,1,400.0,Chandapura,Super built-up Area,Ready To Move,25.0,20.28,4.72,18.87
+1044.0,2,2,2,522.0,Other,Plot Area,Ready To Move,85.0,95.67,-10.67,12.55
+1308.0,2,2,2,654.0,Narayanapura,Super built-up Area,Ready To Move,89.04,69.41,19.63,22.05
+1756.0,3,3,2,585.3333333333334,Harlur,Super built-up Area,Ready To Move,131.0,121.86,9.14,6.97
+1160.0,2,2,1,580.0,Raja Rajeshwari Nagar,Super built-up Area,Under Construction,70.0,46.23,23.77,33.96
+1075.0,2,2,2,537.5,Kothanur,Super built-up Area,Ready To Move,53.0,40.73,12.27,23.16
+985.0,2,2,1,492.5,Abbigere,Super built-up Area,Ready To Move,38.92,37.05,1.87,4.8
+933.0,2,2,1,466.5,Thanisandra,Super built-up Area,Under Construction,55.0,52.45,2.55,4.64
+2181.0,4,3,2,545.25,Marathahalli,Super built-up Area,Ready To Move,152.0,143.2,8.8,5.79
+1079.0,2,2,1,539.5,9th Phase JP Nagar,Super built-up Area,Under Construction,60.0,52.12,7.88,13.14
+1662.0,3,3,2,554.0,Akshaya Nagar,Built-up Area,Ready To Move,85.5,88.92,-3.42,4.0
+1680.0,3,3,2,560.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,120.0,119.39,0.61,0.51
+1460.0,3,3,3,486.6666666666667,Kothanur,Super built-up Area,Ready To Move,71.0,68.81,2.19,3.08
+1153.0,2,2,2,576.5,Budigere,Super built-up Area,Ready To Move,56.5,56.91,-0.41,0.73
+1335.0,3,2,2,445.0,Kathriguppe,Super built-up Area,Ready To Move,73.43,77.64,-4.21,5.74
+1027.0,2,2,1,513.5,Tumkur Road,Super built-up Area,Ready To Move,68.62,62.83,5.79,8.44
+1710.0,2,2,2,855.0,Cooke Town,Super built-up Area,Ready To Move,200.0,166.24,33.76,16.88
+1253.0,2,2,1,626.5,Electronic City Phase II,Built-up Area,Ready To Move,65.8,46.81,18.99,28.87
+510.0,1,1,0,510.0,Other,Built-up Area,Ready To Move,34.0,38.44,-4.44,13.05
+1503.0,3,2,2,501.0,Other,Built-up Area,Ready To Move,93.0,112.09,-19.09,20.53
+1998.0,3,3,2,666.0,Other,Super built-up Area,Ready To Move,117.0,161.2,-44.2,37.78
+1153.0,2,2,2,576.5,Budigere,Super built-up Area,Ready To Move,56.7,56.91,-0.21,0.37
+1100.0,2,2,1,550.0,Yelahanka,Super built-up Area,Ready To Move,60.0,54.91,5.09,8.49
+3596.0,4,5,1,899.0,Iblur Village,Super built-up Area,Ready To Move,282.0,278.75,3.25,1.15
+1495.0,2,2,2,747.5,Kasavanhalli,Built-up Area,Ready To Move,83.0,84.61,-1.61,1.94
+1180.0,2,2,1,590.0,Koramangala,Super built-up Area,Ready To Move,128.0,148.12,-20.12,15.72
+1141.0,2,2,1,570.5,Anandapura,Super built-up Area,Ready To Move,50.0,46.13,3.87,7.75
+1285.0,2,2,2,642.5,EPIP Zone,Super built-up Area,Ready To Move,82.0,78.88,3.12,3.8
+1115.0,2,2,1,557.5,Bannerghatta Road,Super built-up Area,Under Construction,61.0,62.04,-1.04,1.71
+1113.0,2,2,1,556.5,Akshaya Nagar,Super built-up Area,Ready To Move,52.0,49.45,2.55,4.91
+1625.0,3,3,3,541.6666666666666,Other,Carpet Area,Ready To Move,92.0,126.69,-34.69,37.7
+1200.0,2,2,1,600.0,Yelahanka,Plot Area,Ready To Move,70.0,76.63,-6.63,9.48
+500.0,1,1,1,500.0,8th Phase JP Nagar,Super built-up Area,Under Construction,30.0,1.0,29.0,96.67
+1700.0,3,3,3,566.6666666666666,KR Puram,Super built-up Area,Ready To Move,105.0,87.13,17.87,17.02
+1444.0,2,2,2,722.0,Budigere,Super built-up Area,Ready To Move,70.0,79.3,-9.3,13.29
+1363.0,2,2,1,681.5,Electronic City,Super built-up Area,Ready To Move,79.0,77.65,1.35,1.71
+1025.0,2,2,2,512.5,Horamavu Banaswadi,Super built-up Area,Ready To Move,45.0,33.77,11.23,24.96
+1625.0,3,3,3,541.6666666666666,Other,Super built-up Area,Ready To Move,92.0,126.87,-34.87,37.9
+1170.0,2,2,2,585.0,Munnekollal,Built-up Area,Ready To Move,59.0,53.94,5.06,8.58
+1260.0,3,5,1,420.0,BTM 2nd Stage,Plot Area,Ready To Move,185.0,136.71,48.29,26.1
+1084.0,2,2,1,542.0,Kudlu,Super built-up Area,Ready To Move,53.0,51.02,1.98,3.73
+1257.0,2,2,1,628.5,Hoodi,Super built-up Area,Ready To Move,69.0,70.77,-1.77,2.56
+1197.0,2,2,1,598.5,Harlur,Built-up Area,Ready To Move,84.0,72.94,11.06,13.16
+1216.0,2,2,1,608.0,Whitefield,Super built-up Area,Under Construction,75.0,70.58,4.42,5.9
+1300.0,2,2,2,650.0,Kaikondrahalli,Super built-up Area,Ready To Move,61.0,78.84,-17.84,29.25
+705.0,1,1,1,705.0,Nagavarapalya,Super built-up Area,Under Construction,57.0,44.29,12.71,22.3
+1140.0,2,2,3,570.0,Varthur,Super built-up Area,Ready To Move,55.5,49.08,6.42,11.57
+1035.0,2,2,2,517.5,Banashankari Stage V,Super built-up Area,Ready To Move,35.77,29.97,5.8,16.22
+412.5,1,1,0,412.5,Rachenahalli,Super built-up Area,Under Construction,19.8,6.99,12.81,64.69
+1118.0,2,2,2,559.0,Seegehalli,Super built-up Area,Under Construction,37.5,48.99,-11.49,30.65
+1277.5,2,2,0,638.75,Yeshwanthpur,Super built-up Area,Ready To Move,95.815,93.42,2.39,2.5
+950.0,2,2,1,475.0,Kaggalipura,Super built-up Area,Ready To Move,50.0,54.84,-4.84,9.67
+1128.0,2,2,1,564.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,48.79,42.46,6.33,12.98
+635.0,2,1,1,317.5,Kodigehalli,Super built-up Area,Ready To Move,28.0,37.03,-9.03,32.25
+1700.0,3,3,2,566.6666666666666,Uttarahalli,Carpet Area,Ready To Move,88.0,90.93,-2.93,3.33
+1991.0,3,4,2,663.6666666666666,Budigere,Super built-up Area,Ready To Move,103.0,128.55,-25.55,24.8
+1245.0,2,2,2,622.5,Kasavanhalli,Super built-up Area,Ready To Move,80.0,69.12,10.88,13.6
+1565.0,2,2,2,782.5,Mallasandra,Super built-up Area,Ready To Move,69.0,91.91,-22.91,33.2
+1050.0,2,2,2,525.0,9th Phase JP Nagar,Super built-up Area,Under Construction,39.0,48.91,-9.91,25.41
+1185.0,2,2,1,592.5,Murugeshpalya,Super built-up Area,Ready To Move,85.0,48.78,36.22,42.61
+800.0,2,2,1,400.0,Other,Super built-up Area,Ready To Move,55.0,63.84,-8.84,16.07
+1140.0,2,2,2,570.0,Anekal,Super built-up Area,Under Construction,52.0,53.83,-1.83,3.51
+1274.0,2,2,2,637.0,BTM 2nd Stage,Super built-up Area,Ready To Move,70.0,123.67,-53.67,76.67
+1100.0,2,2,1,550.0,Other,Super built-up Area,Ready To Move,85.0,86.92,-1.92,2.26
+1125.0,2,2,1,562.5,EPIP Zone,Built-up Area,Ready To Move,65.0,63.79,1.21,1.86
+1220.0,2,2,1,610.0,Marathahalli,Super built-up Area,Ready To Move,56.5,68.06,-11.56,20.46
+3750.0,4,4,0,937.5,Kadugodi,Plot Area,Ready To Move,210.0,304.98,-94.98,45.23
+1070.0,2,2,1,535.0,BTM 2nd Stage,Super built-up Area,Ready To Move,48.0,108.94,-60.94,126.97
+1200.0,4,4,0,300.0,Other,Plot Area,Under Construction,120.0,95.82,24.18,20.15
+1345.0,2,2,1,672.5,Uttarahalli,Built-up Area,Under Construction,67.0,59.89,7.11,10.61
+1056.0,2,2,1,528.0,Haralur Road,Super built-up Area,Ready To Move,61.0,44.0,17.0,27.87
+1715.0,3,3,2,571.6666666666666,Green Glen Layout,Super built-up Area,Ready To Move,105.0,112.53,-7.53,7.17
+1382.0,3,3,1,460.6666666666667,Doddathoguru,Super built-up Area,Ready To Move,65.0,68.6,-3.6,5.54
+1200.0,4,4,3,300.0,Other,Plot Area,Ready To Move,110.0,91.59,18.41,16.74
+823.0,2,2,1,411.5,Other,Super built-up Area,Ready To Move,80.0,65.61,14.39,17.99
+1200.0,3,2,0,400.0,Ramamurthy Nagar,Plot Area,Ready To Move,66.0,65.48,0.52,0.78
+2700.0,4,5,1,675.0,NRI Layout,Built-up Area,Ready To Move,95.75,170.84,-75.09,78.42
+1093.0,2,2,2,546.5,Thanisandra,Super built-up Area,Ready To Move,70.0,62.48,7.52,10.75
+2400.0,6,6,2,400.0,Other,Plot Area,Ready To Move,245.0,184.77,60.23,24.58
+1027.0,2,2,2,513.5,Haralur Road,Super built-up Area,Ready To Move,43.0,40.79,2.21,5.13
+900.0,2,2,1,450.0,Amruthahalli,Carpet Area,Ready To Move,60.0,41.42,18.58,30.97
+1820.0,3,2,3,606.6666666666666,GM Palaya,Super built-up Area,Ready To Move,86.0,108.13,-22.13,25.73
+1950.0,3,4,2,650.0,Ambedkar Nagar,Super built-up Area,Ready To Move,120.0,127.79,-7.79,6.49
+1500.0,2,2,2,750.0,Other,Super built-up Area,Ready To Move,185.0,116.73,68.27,36.9
+1066.0,2,2,3,533.0,Kaval Byrasandra,Built-up Area,Ready To Move,55.0,49.35,5.65,10.27
+1290.0,2,2,1,645.0,Harlur,Super built-up Area,Ready To Move,85.0,83.85,1.15,1.35
+1304.0,2,2,1,652.0,Yelahanka,Super built-up Area,Ready To Move,69.97,70.61,-0.64,0.91
+1220.0,2,2,2,610.0,Rachenahalli,Super built-up Area,Ready To Move,59.5,62.53,-3.03,5.09
+1749.0,3,3,1,583.0,Vijayanagar,Super built-up Area,Under Construction,117.0,122.01,-5.01,4.29
+905.0,2,2,1,452.5,Mallasandra,Super built-up Area,Ready To Move,35.0,42.09,-7.09,20.27
+1027.0,2,2,1,513.5,Haralur Road,Super built-up Area,Ready To Move,44.0,41.77,2.23,5.07
+2835.0,4,5,2,708.75,Bannerghatta Road,Built-up Area,Ready To Move,260.0,204.95,55.05,21.17
+1255.0,2,2,1,627.5,Hennur Road,Built-up Area,Ready To Move,84.0,67.03,16.97,20.2
+1441.0,3,2,1,480.3333333333333,Tumkur Road,Super built-up Area,Under Construction,95.0,94.11,0.89,0.94
+1175.0,2,2,2,587.5,Yelenahalli,Super built-up Area,Ready To Move,50.0,47.56,2.44,4.88
+1111.0,3,3,1,370.3333333333333,Electronic City,Super built-up Area,Under Construction,50.0,54.64,-4.64,9.29
+800.0,2,2,2,400.0,Kereguddadahalli,Built-up Area,Ready To Move,28.0,19.66,8.34,29.8
+905.0,2,2,1,452.5,Other,Super built-up Area,Under Construction,50.0,73.23,-23.23,46.45
+1165.0,2,2,2,582.5,Other,Super built-up Area,Ready To Move,75.0,90.95,-15.95,21.27
+1610.0,3,4,2,536.6666666666666,Yelahanka,Super built-up Area,Ready To Move,85.0,95.57,-10.57,12.44
+1485.0,3,2,2,495.0,Kaggadasapura,Super built-up Area,Ready To Move,70.0,72.61,-2.61,3.73
+1070.0,2,2,1,535.0,Akshaya Nagar,Super built-up Area,Ready To Move,54.0,46.14,7.86,14.56
+1025.0,2,2,1,512.5,Electronic City Phase II,Built-up Area,Under Construction,26.65,30.57,-3.92,14.71
+1450.0,3,3,2,483.3333333333333,Kaval Byrasandra,Super built-up Area,Ready To Move,75.0,82.94,-7.94,10.58
+1290.0,2,2,2,645.0,Sarjapur Road,Super built-up Area,Ready To Move,88.0,77.81,10.19,11.58
+2845.0,5,5,1,569.0,Kammanahalli,Built-up Area,Ready To Move,140.0,214.38,-74.38,53.13
+1255.0,3,2,1,418.3333333333333,Haralur Road,Super built-up Area,Ready To Move,90.0,55.1,34.9,38.78
+1682.0,3,3,1,560.6666666666666,Lingadheeranahalli,Super built-up Area,Ready To Move,120.0,110.18,9.82,8.19
+1330.0,2,2,1,665.0,Banashankari,Super built-up Area,Ready To Move,78.0,75.52,2.48,3.18
+1150.0,2,3,3,575.0,5th Phase JP Nagar,Built-up Area,Ready To Move,52.5,49.25,3.25,6.19
+2400.0,5,5,2,480.0,Other,Plot Area,Ready To Move,235.0,197.57,37.43,15.93
+1350.0,4,4,2,337.5,Other,Plot Area,Ready To Move,160.0,106.91,53.09,33.18
+1400.0,3,2,2,466.6666666666667,Yelahanka,Super built-up Area,Under Construction,80.54,75.93,4.61,5.73
+1500.0,3,2,2,500.0,Other,Super built-up Area,Ready To Move,120.0,115.57,4.43,3.69
+1130.0,2,2,1,565.0,Other,Super built-up Area,Ready To Move,74.0,89.23,-15.23,20.58
+1216.0,2,2,1,608.0,Whitefield,Super built-up Area,Under Construction,73.0,70.58,2.42,3.32
+1255.0,2,2,1,627.5,Hennur,Super built-up Area,Ready To Move,52.32,57.22,-4.9,9.36
+1236.0,2,2,1,618.0,Mahadevpura,Super built-up Area,Ready To Move,58.0,60.18,-2.18,3.76
+1517.0,2,2,2,758.5,Other,Super built-up Area,Ready To Move,125.0,118.04,6.96,5.57
+1753.0,3,3,2,584.3333333333334,Other,Super built-up Area,Ready To Move,120.0,139.29,-19.29,16.07
+600.0,1,1,1,600.0,Other,Plot Area,Ready To Move,60.0,58.8,1.2,2.0
+1066.0,2,2,1,533.0,Hennur Road,Built-up Area,Ready To Move,52.23,52.49,-0.26,0.5
+870.0,2,2,1,435.0,Kammasandra,Super built-up Area,Ready To Move,24.0,29.1,-5.1,21.24
+1200.0,2,2,0,600.0,Other,Super built-up Area,Ready To Move,90.0,95.59,-5.59,6.21
+943.0,2,2,2,471.5,Jigani,Built-up Area,Ready To Move,48.0,44.44,3.56,7.43
+950.0,2,2,1,475.0,Chandapura,Super built-up Area,Under Construction,25.65,33.13,-7.48,29.18
+1070.0,2,2,2,535.0,Anjanapura,Super built-up Area,Under Construction,37.0,39.19,-2.19,5.92
+1026.0,2,2,1,513.0,Hoodi,Super built-up Area,Under Construction,60.87,54.3,6.57,10.79
+1450.0,3,2,2,483.3333333333333,Bannerghatta Road,Super built-up Area,Ready To Move,78.0,83.76,-5.76,7.38
+888.0,2,2,1,444.0,Anekal,Super built-up Area,Ready To Move,34.0,34.1,-0.1,0.29
+1200.0,2,2,1,600.0,Sarjapur Road,Built-up Area,Ready To Move,93.0,68.1,24.9,26.77
+1375.0,2,2,3,687.5,Singasandra,Built-up Area,Ready To Move,58.0,58.53,-0.53,0.91
+1750.0,3,3,3,583.3333333333334,Ardendale,Super built-up Area,Ready To Move,100.0,98.0,2.0,2.0
+4000.0,4,6,1,1000.0,Hebbal,Super built-up Area,Ready To Move,370.0,337.98,32.02,8.65
+1847.0,3,3,2,615.6666666666666,Hegde Nagar,Super built-up Area,Ready To Move,125.0,124.4,0.6,0.48
+950.0,2,2,0,475.0,Anjanapura,Built-up Area,Ready To Move,30.0,26.84,3.16,10.52
+1220.0,2,2,1,610.0,Bannerghatta Road,Built-up Area,Ready To Move,80.0,65.06,14.94,18.68
+1216.0,2,2,1,608.0,Whitefield,Super built-up Area,Under Construction,72.5,70.58,1.92,2.65
+850.0,2,2,1,425.0,Doddathoguru,Super built-up Area,Ready To Move,25.0,29.21,-4.21,16.82
+1179.0,2,2,1,589.5,Lakshminarayana Pura,Built-up Area,Ready To Move,75.0,74.53,0.47,0.62
+7000.0,4,4,3,1750.0,Kundalahalli,Plot Area,Ready To Move,550.0,639.78,-89.78,16.32
+1025.0,2,2,1,512.5,Electronic City Phase II,Built-up Area,Under Construction,29.6,30.57,-0.97,3.28
+2010.0,3,3,3,670.0,Other,Super built-up Area,Ready To Move,125.0,161.3,-36.3,29.04
+1385.0,2,2,1,692.5,Hennur Road,Super built-up Area,Ready To Move,83.09,80.79,2.3,2.77
+950.0,2,2,2,475.0,Billekahalli,Super built-up Area,Ready To Move,56.0,51.04,4.96,8.86
+1195.0,2,2,1,597.5,Banashankari,Super built-up Area,Ready To Move,35.84,65.13,-29.29,81.73
+1276.0,2,2,0,638.0,Other,Super built-up Area,Ready To Move,146.0,101.44,44.56,30.52
+1153.0,2,2,2,576.5,Budigere,Super built-up Area,Ready To Move,58.0,56.91,1.09,1.88
+5000.0,4,4,3,1250.0,9th Phase JP Nagar,Built-up Area,Ready To Move,290.0,402.87,-112.87,38.92
+1897.0,3,3,2,632.3333333333334,Whitefield,Built-up Area,Under Construction,130.0,123.14,6.86,5.27
+2089.0,3,3,2,696.3333333333334,Sarjapur Road,Super built-up Area,Ready To Move,148.0,146.58,1.42,0.96
+1050.0,2,2,1,525.0,7th Phase JP Nagar,Super built-up Area,Ready To Move,75.0,69.71,5.29,7.06
+2500.0,5,5,2,500.0,5th Phase JP Nagar,Super built-up Area,Ready To Move,110.0,156.57,-46.57,42.34
+1160.0,2,2,3,580.0,Bommanahalli,Super built-up Area,Ready To Move,53.0,53.96,-0.96,1.81
+1068.0,2,2,3,534.0,Pai Layout,Built-up Area,Ready To Move,48.0,34.6,13.4,27.92
+1880.0,4,4,0,470.0,Hennur Road,Built-up Area,Under Construction,154.0,115.03,38.97,25.3
+1200.0,2,2,0,600.0,Hulimavu,Plot Area,Ready To Move,75.0,85.17,-10.17,13.56
+1252.0,3,2,3,417.3333333333333,Electronic City Phase II,Built-up Area,Under Construction,65.0,41.84,23.16,35.63
+1330.0,3,3,2,443.3333333333333,Subramanyapura,Super built-up Area,Ready To Move,72.0,77.12,-5.12,7.11
+900.0,2,2,0,450.0,TC Palaya,Plot Area,Ready To Move,55.0,55.59,-0.59,1.08
+1308.0,2,2,2,654.0,Sarjapura - Attibele Road,Built-up Area,Ready To Move,37.0,41.6,-4.6,12.43
+1120.0,2,2,2,560.0,Mahadevpura,Super built-up Area,Ready To Move,53.0,50.28,2.72,5.14
+1620.0,3,3,1,540.0,Harlur,Super built-up Area,Ready To Move,110.0,110.68,-0.68,0.61
+2000.0,4,2,1,500.0,Other,Built-up Area,Under Construction,160.0,151.43,8.57,5.36
+1200.0,2,2,1,600.0,Mico Layout,Built-up Area,Ready To Move,53.5,31.72,21.78,40.7
+769.0,2,2,1,384.5,Electronic City Phase II,Super built-up Area,Ready To Move,40.0,13.31,26.69,66.72
+1830.5,3,3,0,610.1666666666666,Hennur,Super built-up Area,Under Construction,84.205,107.85,-23.64,28.08
+1302.0,2,2,1,651.0,Kothanur,Super built-up Area,Ready To Move,68.5,59.17,9.33,13.62
+1128.0,2,2,2,564.0,Raja Rajeshwari Nagar,Super built-up Area,Ready To Move,38.24,41.48,-3.24,8.48
+800.0,2,2,2,400.0,Kalena Agrahara,Super built-up Area,Ready To Move,30.0,29.57,0.43,1.44
+1265.0,3,2,2,421.6666666666667,Uttarahalli,Super built-up Area,Ready To Move,65.0,51.12,13.88,21.36
+1277.0,2,2,1,638.5,Whitefield,Super built-up Area,Under Construction,77.0,75.27,1.73,2.25
+1254.0,3,2,2,418.0,Kanakapura,Super built-up Area,Under Construction,70.0,62.36,7.64,10.91
+1050.0,2,2,2,525.0,Kaggadasapura,Super built-up Area,Ready To Move,48.0,40.48,7.52,15.68
+1245.0,3,2,1,415.0,Subramanyapura,Super built-up Area,Ready To Move,68.0,69.4,-1.4,2.06
+753.0,2,3,3,376.5,Banjara Layout,Plot Area,Ready To Move,59.5,50.13,9.37,15.75
+2225.0,3,2,1,741.6666666666666,Whitefield,Super built-up Area,Ready To Move,125.0,154.81,-29.81,23.84
+697.0,1,1,0,697.0,Yelahanka,Super built-up Area,Under Construction,45.0,18.87,26.13,58.06
+1255.0,2,2,2,627.5,Panathur,Super built-up Area,Ready To Move,79.0,78.87,0.13,0.16
+552.0,1,1,1,552.0,5th Phase JP Nagar,Super built-up Area,Ready To Move,23.5,5.97,17.53,74.6
